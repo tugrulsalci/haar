@@ -1,0 +1,1527 @@
+STATE OF THE DISCIPLINE
+Greek Vase Painting
+JOHN H. OAKLEY
+Abstract degree of emphasis on various aspects such as inter-
+This article presents a synthesis of the developments in pretation of subject, collecting, typology, cataloguing,
+the field of Greek vase painting during the last 15 years. chronology, and attribution. Although scholarship
+I first place various types of publications and fields of
+continues today in all these areas, more emphasis is
+inquiry into a historical context and then consider the
+being placed on context, trade, shape, the technical
+current state of research in the various subareas. I close
+with comments on emerging practices and trends in the aspects of production, the history of collecting, and
+field and some of the major problems that need to be theoretical approaches in interpreting the images—
+addressed.* especially the so-called “genre” or “everyday life” im-
+ages—than previously.
+Each year, hundreds of publications on Greek vase
+introduction
+painting appear, almost all of which are collected and
+The study of Greek vase painting has long held an briefly summarized every two years in the Bulletin Ar-
+important position in the field of classical archaeology, chéologique: Céramique of the Revue des Études Grecques.
+with serious studies of Greek painted ceramics begin- This important scholarly resource was initiated in 1960
+ning in earnest during the 18th century.1 The term by Henri Metzger and is now continued by a group of
+itself, Greek vase painting, is interpreted slightly differ- successors under the leadership of Maffre. The most
+ently by different scholars; some, for example, include recent issue is the joint product of six experts: Bellelli,
+painted vases from the Greek Bronze Age, while oth- Dupont, Fontannaz, Frère, Maffre, and Siebert.2 Since
+ers do not. Most include Protogeometric, Geometric, this article reflects the current state of the field, I limit
+and Hellenistic painted vases, but the essential core, myself primarily, and admittedly arbitrarily, to includ-
+to which the bulk of the scholarship is devoted, is the ing works with a publication date of 1996 or later—that
+figured vases from the Archaic and Classical periods is, the last 15 years—and focus on those I consider to be
+(700–323 B.C.E.). It is this core that this article primar- good representatives of the observations I make.3
+ily considers, although much of what is said is relevant
+excavation pottery
+to the study of the other painted vases.
+The primary focus of the study of Greek vase paint- The majority (by far) of publications featuring Greek
+ing has changed during the centuries, as has the figured ceramics are excavation reports, ranging from
+* I must fi rst apologize to anybody I may have offended John Camp, William A.P. Childs, Stacey Gannon-Wright, Jas-
+either by not including their contribution(s) to scholarship per Gaunt, Martin Gyuzelev, Joachim Heiden, Klaus Junker,
+or not suffi ciently stressing its importance when I have. I can Nikolaos Kaltsas, Donna C. Kurtz, Adrienne Lezzi-Hafter,
+only plead for forgiveness in that the bibliography is immense, Jean-Luc Martinez, Dimitar Nedev, Michael Padgett, Maria Pi-
+the space to review limited, and my own knowledge sometimes pili, Maria Saffi otti, Ann Sinfi eld, Irma Wehgartner, and Maria
+wanting. I have done my best to try to present a balanced over- Viglaki. Finally, special thanks are due to Editor-in-Chief Nao-
+view, choosing representative books and articles, but as is the mi J. Norman, who solicited this review, and to the anonymous
+case with all humans, I am sure that some of my prejudices reviewers for the AJA, all of whom helped make this a much
+show and that there are good arguments for choosing differ- better contribution. Needless to say, only I am responsible for
+ent representative books or articles than I have. I am particu- the opinions expressed in this article.
+larly grateful to the following colleagues who have read and 1 Cook 1972, 287–327; Sparkes 1996, 34–63; Nørskov 2002,
+critiqued all or part of the manuscript or who have provided 27–80.
+useful information: Serge Alexandre, Robert Cromey, Martine 2 Maffre et al. 2008. Occasionally the article has appeared
+Denoyelle, Sherry Fox, Bilga Hürmüzlü, Bettina Kreuzer, Kath- late.
+leen Lynch, Claire Lyons, Jean-Jacques Maffre, Ian McPhee, 3 The proceedings of a round table in Bern (Association
+Eleni Nodarou, Ewdoksia Papuci-Wladyka, Gerry Schaus, Udo Suisse d’Archéologie Classique 1996), which focused on the
+Schlotzhauer, Alan Shapiro, and Athena Tsingarda. For help current state and future of vase painting studies in 1996, pro-
+with the illustrations, I also want to thank Sabine A lbersmeier, vides a useful backdrop for this review.
+599
+American Journal of Archaeology 113 (2009) 599–627
+
+600 JOHN H. OAKLEY [AJA 113
+a mere mention of new finds made at a specific site
+to fully detailed publications of entire complexes
+or sites. Classical archaeologists publishing figured
+pottery from large sites excavated over many years
+have traditionally devoted single volumes to one or
+occasionally more than one type of pottery. This for-
+mat continues: Moore’s magnificent volume on the
+Attic red-figure and white-ground pottery from the
+Athenian Agora is a good example (fig. 1).4 Scholars
+producing these volumes often have to include pot-
+tery from old excavations whose exact findspot and
+context are no longer known. Such is the case with
+Kreuzer’s fine study of the Attic black-figure pottery
+from the Heraion on Samos, which also analyzed the Fig. 1. Death of the Niobids. Attic red-figure pyxis (Agora P
+vases according to their function (fig. 2).5 One of the 26849) (courtesy J. Camp).
+advantages of the excavation report is that it allows a
+quick overview of one type of pottery at a site, which is
+all the more interesting if it is an import, such as the by increased information about both the vases used
+Attic black-figure found on Samos. It likewise assists in these practices and the archaeological context in
+in bettering our understanding of individual paint- which these vases were found. In addition, these kinds
+ers and potters and for discerning the emphasis on of publications clarify the chronological relationship
+particular subjects or shapes found at particular sites. of various types of pottery and artifacts to one another,
+Sometimes the preparation of this type of volume can as well as the chronological relationships of different
+lead to a new overall study of the type of pottery fea- parts of the archaeological site.
+tured in it, as is the case with Zaphiropoulou’s recent Unfortunately, there is much excavated pottery that
+study of the so-called Melian Ware found on Delos.6 has either never been published or only rudimentarily
+Other volumes, such as Olympische Forschungen 28, study mentioned or illustrated, and full counts of the pot-
+all the imported pottery from one time period, in this tery found at one site or in large deposits are often
+case the archaic,7 thereby providing an overall picture not given. Recent scholarship has made us all much
+of the imported pottery at one time and a clearer pic- more aware of the destruction brought to archaeologi-
+ture of trade patterns. cal sites by looters looking for antiquities to supply the
+The major disadvantage to this approach, however, art market and how the vases surfacing from these il-
+is that the vases have often not been published with legal activities have lost much of their scientific value
+the other material found with them, so their deposi- because their archaeological context is not known.9 It
+tional context is not evident or considered. The cur- is time for archaeologists to bring to task excavators
+rent trend, therefore, is to publish the vases within who do not publish their finds. Not only do the con-
+their archaeological contexts, as is the case with two texts of the ceramics that they have excavated remain
+recent volumes from the Kerameikos excavations: unknown, but so, too, do the ceramics themselves
+Kunze-Götte’s study of archaic and classical graves since they often reside in storage and are inaccessible
+and Knigge’s publication of Bau Z.8 Inclusion of the to scholars—a double loss.10 The Archaeological In-
+archaeological context enables us to pose different stitute of America’s Code of Professional Standards
+questions and to ascertain how the pottery was used and the Register of Professional Archaeologists’ Code
+in a variety of circumstances, including cult, ritual, of Conduct stipulate that archaeologists make public
+and domestic use, and in a variety of transactions, their research in a timely fashion, but many excavators
+including trade, and in a variety of venues, including are not living up to these standards.
+the sanctuary, the graveyard, the marketplace, and Another complication is the dearth of scholars
+the household. Our knowledge of dining and burial under the age of 55 in the United States, Germany,
+practices, among other social activities, is enhanced Russia, and Switzerland who are trained in publishing
+4 Moore 1997. 8 Kunze-Götte et al. 2000b; Knigge 2005.
+5 Kreuzer 1997a. 9 For the nature of the art market in this respect, see esp.
+6 Zaphiropoulou 2003. Watson and Todeschini 2006.
+7 Kunze-Götte et al. 2000a. 10 See the comments in Cook 2000.
+
+2009] GREEK VASE PAINTING 601
+Fig. 2. Herakles and Nereus. Attic black-figure ovoid amphora. Samos, Samos Archaeological
+Museum, inv. no. K 1423 (H. Wagner; DAI Athens, neg. Samos 2294).
+Greek excavation pottery. I attribute this to the low in a research process that allows others to approach
+esteem in which the study of Greek ceramics is held the material in different ways. The publication of
+in some of these countries. In Germany, for example, more catalogues with excellent illustrations and pro-
+the study of Roman art, especially Roman sculpture, file drawings is needed, especially of small, less acces-
+has been preeminent the last few decades. Although sible collections; unfortunately, in the United States
+there is a new generation of German professors who and other countries, this basic research is often not
+are interested in “Vasenforschung,” they are unfor- as well funded or valued as other types of research in
+tunately often not interested in excavation pottery. Greek archaeology. For example, the National Endow-
+And to a good number of American scholars, those ment for the Arts used to support the production of
+who study pottery—as opposed to those who excavate volumes of the Corpus Vasorum Antiquorum (see below)
+it—are not considered archaeologists. Yet pottery is but no longer does so.
+by far the most common artifact found in most exca- Catalogues are part of a long and continuous tra-
+vations, and excavators need pottery experts to date dition in the study of Greek figured pottery, inspired
+and publish these finds. If excavators are to publish chiefly by the publication in 1766–1776 of Sir William
+this material properly, more pottery experts need to Hamilton’s collection of Greek vases.11 This publica-
+be trained and their contributions properly recog- tion has been called the “first great work on Greek
+nized and valued. pottery.”12 By the middle of the 19th century, the mu-
+seum catalogue had been introduced, a form of pub-
+catalogues
+lication that continues today. The last 15 years have
+The importance of cataloguing is obvious, for it seen a continuous stream of museum catalogues of
+makes known and available to scholars (and the pub- Greek vases. Some, such as the catalogue for the collec-
+lic) pottery found in excavations or housed in collec- tion of the University of Melbourne, are broad-based
+tions; catalogues both enlarge the corpus of known ceramic publications;13 others, such as the catalogue
+vases and increase our overall knowledge of Greek for the Theodor Collection of Attic black-figured vas-
+art and archaeology. They are an important first step es, are more narrowly focused.14 Unfortunately, the
+11 Hugues d’Hancarville 1766–1776. 13 Connor and Jackson 2000.
+12 Cook 1972, 278. 14 Heesen 1996.
+
+602 JOHN H. OAKLEY [AJA 113
+Theodor Collection catalogue (and some others) To date, more than 325 fascicles of the CVA have
+served as a precursor to an auction catalogue and so been published from 27 different countries. The Ger-
+contributed to the market for Greek artifacts.15 Cata- mans, whose contribution is supported by the Bayer-
+logues of private collections, therefore, are falling out ische Akademie der Wissenschaft, have produced
+of favor because of abuses in the art market, and auc- the most: 84 fascicles (plus three from the former
+tion and sales catalogues, including those of Sotheby’s Deutsche Demokratische Republik) and three Bei-
+and Christie’s, include fewer and fewer vases, many of hefte. The latter are new and publish papers from
+which were known before 1970, the year the UNESCO conferences held under the aegis of the Bayerische
+resolution uses as the cutoff for what archaeologists Akademie der Wissenschaft. The first Beiheft con-
+consider legal antiquities. tains papers on a variety of subjects connected with
+Museum catalogues normally publish either an en- the study of painted vases, including ancient repairs,
+tire collection of pottery or a specific part of it, usu- preliminary drawings, chronology, and the history of
+ally defined by fabric—so, for example, all the Attic collections.21 The second volume focuses on conser-
+figured vases, or all the South Italian vases.16 In other vation and restoration, and the third on Attic vases in
+cases, when all or part of the museum’s ancient art Etruscan contexts.22 A fourth on hermeneutics is in
+collection is published, only part of it is vases.17 Some preparation.23 The French have started a similar series,
+individual articles are also catalogues of part or all of Cahiers du Corpus Vasorum Antiquorum France, the initial
+a collection.18 Catalogue-like in format but not true volume of which features papers from a conference
+catalogues are the now popular, glossy guides to the on the purchasers of Greek vases.24
+highlights of a particular collection. Often they feature In addition to the countries that have historically
+some vases, and occasionally there is a guide for only produced CVA volumes, other countries have recently
+the most important vases in a collection.19 become involved in the project. Most notable are the
+16 Russian volumes from the State Hermitage Muse-
+The Corpus Vasorum Antiquorum um and Pushkin Museum.25 Other countries that have
+A special type of catalogue designed primarily for emerged during the last decade are Ireland, Finland,
+ancient vases is the Corpus Vasorum Antiquorum (CVA). Australia, and Serbia and Montenegro.26 The first vol-
+This long-term project functions under the aegis of ume from Turkey is being planned at this point. Den-
+the Union Académique Internationale and is its old- mark, which had not produced a volume since 1963,
+est research project. The CVA was conceived in 1919 has begun to do so once again,27 as has Hungary after
+by Edmond Pottier, who published the first volume of a long hiatus;28 Austria, and perhaps Belgium, will
+the series in 1923.20 Originally, the goal was to publish shortly do the same. Others, such as Greece, have no-
+illustrations and basic descriptions of all ancient vases tably increased their production recently.29 The Poles,
+dating from prehistoric to Roman times. Today, the meanwhile, are redoing their first three (pre–World
+project continues to flourish. Many of the fascicles now War II) volumes with better illustrations and an up-
+focus primarily on Greek painted pottery, particularly to-date commentary. The United States continues
+those decorated in the black-figure and the red-figure steadily to produce volumes, seven since 1996, four of
+techniques, although there are volumes dedicated to which are from the J. Paul Getty Museum.30
+other types of figured ceramics, including Corinthian, Several new, exciting trends are noticeable. Good
+East Greek, Geometric, and Etruscan pottery of vari- pro file drawings (often using new techniques) in CVA
+ous types. Other primarily nonfigured fabrics, such publications are now a standard. Two recent volumes
+as Cypriot, Mycenaean, and Attic black-gloss, are also from Amsterdam, for example, used for the first time
+sometimes included. computerized tomography (CT) scans to create the
+15 Sotheby’s 1998. 24 de La Genière 2006a.
+16 E.g., Schwarz 1996; Iozzo 2002; Panvini 2005. 25 CVA Moscow, Pushkin 1–7 (Russia 1–9); CVA St. Peters-
+17 E.g., Ferrari et al. 1998. burg, Hermitage 1–7 (Russia 8–13).
+18 Smith 2003. 26 CVA Belgrade, National Museum 1 (Serbia and Monte-
+19 Kunisch 1996; Choremi-Spetsieri and Zarkadas 2006; Al- negro 1); CVA Dublin and Cork 1 (Ireland 1); CVA Finland 1;
+bersmeier 2008. CVA Sydney, Nicholson Museum 1 (Australia 1).
+20 For a short history of the CVA, see Bentz 2002a. For Pot- 27 CVA Ny Carlsberg 1 (Denmark 10); CVA Thorvaldsens
+tier, see Rouet 2001; Kurtz 2004. Museum 1 (Denmark 9).
+21 Bentz 2002b. 28 CVA Budapest, Musée des Beaux-Arts 2 (Hungary 2).
+22 Bentz and Reusser 2004; Bentz and Kästner 2007. 29 Eight volumes since 1986 (CVA Greece 3–10).
+23 Schmidt and Oakley (forthcoming). 30 CVA United States of America 31–37.
+
+2009] GREEK VASE PAINTING 603
+profile drawings.31 The major advantage of this tech-
+nique is that the interior profile of closed shapes is vis-
+ible, which aids in identifying potters and workshops.
+The major disadvantage is that the exterior profiles
+are often blurry and the fine details of potting used in
+identifying potters are not clearly discernable.
+Also helpful is the listing of the capacity of each vase
+that is included in some volumes.32 Furthermore, frag-
+ments are sometimes reproduced at 1:1 to facilitate the
+finding of joins with fragments in other collections.33
+Fascicles with color plates are becoming more com-
+mon, and most countries no longer produce volumes
+with loose plates but employ bound plates printed on
+both sides. This makes the volumes cheaper to pro-
+duce and prevents the plates from becoming separated
+Fig. 3. Beazley Archive at Oxford (courtesy D. Kurtz).
+from the text. Controversial is the fascicle of the Mara-
+thon Museum because it is written in modern Greek,
+rather than in one of the four traditional languages
+for the CVA: English, French, German, and Italian.34 larly Athenian vases. Its pottery database was started
+Unfortunately, the practice in the British series is to in 1979 and went online in 1998, making available to
+sometimes use photographs that are too small to reveal scholars an easily searchable database of Attic figured
+all the details.35 This is not the case with the volume vases.38 This is an invaluable tool for all. Indeed, some
+publishing the fragmentary vases from the excavations scholars now include the Beazley Archive number for
+of the HMS Colossus, the ship that was wrecked carrying vases referenced in their scholarship.
+part of Hamilton’s second collection of Greek vases A similar archive for South Italian figured vases, the
+to England.36 Normally vases found in excavations are Trendall Archive, is housed at La Trobe University
+not published in CVA volumes, per the original goals in Melbourne, Australia.39 The archive contains both
+of the project and because their archaeological con- the approximately 40,000 photographs collected by
+text would not be included, but these fragments were the late Arthur Dale Trendall and his library. A text
+acquired by the British Museum and are now part of database has been produced for virtually all the South
+their collection. Italian red-figure fabrics, except Apulian, but the da-
+Some 250 out-of-print volumes of the CVA are now tabase is only available for consultation at La Trobe.
+available online via the Beazley Archive in Oxford.37 There are plans to add Apulian and to attach digitized
+Not only can these volumes be searched by country images to the text.
+and collection but also by fabric, shape, and tech- Several museums have put images and text about
+nique. An even wider range of fields is available for the vases in their collections online (e.g., Ian Potter
+Attic black- and red-figure vases, including subject, Museum of Art, The University of Melbourne vase col-
+artist, and findspot. lection);40 others offer only a selection of their vases
+The Beazley Archive at Oxford continues to thrive (e.g., Winchester College, England;41 Krannert Art
+(fig. 3). Begun in 1970 with the notes, photographs, Museum, University of Illinois, Urbana- Champaign).42
+and drawings of Sir John Davidson Beazley, former This practice was popular in the 1990s but has de-
+Lincoln Professor of Classical Archaeology at Oxford, clined noticeably, very likely in part because of copy-
+the archive has steadily grown over the years to in- right concerns that affect the reuse of images placed
+clude more than a quarter of a million photographs, on the Internet. Nevertheless, there are many images
+the vast majority of which are of Greek vases, particu- of Greek vases available online. The Perseus Digital
+31 CVA Allard Pierson Museum 3–4 (Netherlands 9–10). 38 http://www.beazley.ox.ac.uk.
+32 E.g., CVA Bochum 1–3 (Germany 79, 81–82). 39 http://www.latrobe.edu.au/trendall/archive.htm.
+33 This has become standard in the volumes from the J. Paul 40 http://vm.arts.unimelb.edu.au/tours/Gvases/vaselist.html.
+Getty Museum. 41 http://www.winchestercollege.co.uk/UserFiles/File/A%
+34 CVA Marathon Museum 1 (Greece 7); Hemelrijk 2004. 20selection%20of%20Greek%20vases%20in%20Winches-
+35 E.g., CVA Glasgow 1 (Great Britian 18); CVA Winchester ter%20College.pdf.
+College 1 (Great Britain 19). 42 http://www.kam.uiuc.edu/explore/greekKama/grkintro.
+36 CVA British Museum 10 (Great Britain 20). html.
+37 http://www.cvaonline.org.
+
+604 JOHN H. OAKLEY [AJA 113
+Library is one of the richest and finest sources, with exhibition includes all the attributed vases from the
+good scholarly content in the commentary;43 and the site.53 Strikingly beautiful is the catalogue for The Colors
+Museum of Fine Arts, Boston, has made its entire col- of Clay: Special Techniques in Athenian Vases, which fea-
+lection of antiquities available online.44 tured Attic vases of special production and decorated
+with techniques other than black-figure or red-figure
+exhibitions
+(e.g., coral-red, white-ground, Six’s technique).54 Le
+Greek painted pottery is a standard element in vase grec et ses destins, the third, follows the often long
+many exhibitions about the Greek and Etruscan world. and diverse life of Greek painted pottery from its pro-
+Some recent major exhibits in which Greek pottery duction to its use and afterlife in museums and as a
+has played a key role include (1) several in response source of artistic inspiration.55 Earlier this year, the Na-
+to the 2004 Olympic Games in Athens, such as Agon tional Museum in Athens finished installing the long-
+at the National Museum in Athens;45 (2) several deal- inaccessible and very important Vlastos Collection of
+ing with daily life, such as the exhibition at Dartmouth Greek vases in a new permanent exhibition.
+College about Greek children and childhood and that
+at Mariemont about perfume;46 (3) those dealing with conferences, colloquia, and workshops
+myth, such as the exhibition in Munich on Herakles;47
+Papers on Greek vase painting have been presented
+(4) the monumental exhibition in Berlin exploring
+frequently at conferences for many years, but confer-
+the idea of the Greek classical;48 and (5) the exhibition
+ences devoted to Greek ceramics are very much a re-
+in Rome of stolen antiquities that have been returned
+cent phenomenon, starting in earnest in 1984 with
+to Italy.49 Both myth and everyday life are featured on
+the University of Amsterdam’s ground-breaking “An-
+the pottery exhibited in Worshiping Women: Ritual and
+cient Greek and Related Pottery.”56 Today, these vase
+Reality in Classical Athens, the latest in a run of impor-
+conferences are normally large, international affairs.
+tant exhibitions organized by the Onassis Cultural
+Some, such as that in Kiel in 2001 on Greek ceramics
+Center in New York.50
+in cultural context, were broad in scope and includ-
+As more and more people realize the importance of
+ed papers on both figured and nonfigured pottery.57
+archaeological context, exhibitions of material in pri-
+The subject of others is much more narrowly defined.
+vate collections (esp. pieces without known findspots
+These include a symposium on Panathenaic amphoras
+and a known history) are becoming a thing of the
+(fig. 4) in Rauischholzhauen in 1998, a colloquium on
+past: the Martin von Wagner Museum’s Mythen und
+fourth-century Attic ceramics in the western Mediter-
+Menschen and the beautiful exhibition The Centaur’s
+ranean in Arles, published in 2000, and another at the
+Smile and its catalogue are exceptions.51 Exhibitions
+British Museum on Naukratis and East Greek pottery.58
+featuring material from particular archaeological ex-
+“Athenian Potters and Painters” was the theme of two
+cavations, by contrast, are becoming more frequent.
+international conferences held appropriately in Ath-
+Noteworthy here was the exhibition and catalogue
+ens where the vases were made, while a roundtable was
+of recent finds from the excavations for the Metro at
+held in Naples in 2000 to discuss the future of the study
+Athens, The City Beneath the City.52
+of Apulian red-figure after the death of Trendall, the
+As a whole, exhibitions dedicated only to Greek
+leading figure in the study of South Italian vase paint-
+painted pottery are not nearly as common as those
+ing.59 The published proceedings of the special confer-
+with only some Greek vases, but three recent ones are
+ence held in connection with the exhibition The Colors
+of particular note for their outstanding catalogues. Ta
+of Clay: Special Techniques in Athenian Vases further en-
+Attika: Veder greco a Gela featured the Greek figured
+lightens our understanding of these special products.60
+vases found at Gela; the illustrated catalogue for the
+Other conferences of note include the roving one held
+43 http://www.perseus.tufts.edu/hopper. 55 Rouillard and Verbanck-Piérard 2003.
+44 http://www.mfa.org/collections/search_art.asp. 56 Brijder 1984. The precursor and impetus for the Amster-
+45 Kaltsas 2004. dam conference was a small symposium at Tübingen in 1978
+46 Neils and Oakley 2003; Verbanck-Piérard et al. 2008. about vase painting studies after Beazley (Deutscher Archäol-
+47 Wünsche 2003. ogischen-Verband 1979).
+48 Maischberger 2002. 57 Schmaltz and Söldner 2003; see also Villanueva Puig et
+49 Godart and De Caro 2007. al. 1999.
+50 Kaltsas and Shapiro 2008. 58 Sabattini 2000; Bentz and Eschbach 2001; Villing and
+51 Güntner 1997; Padgett 2003. Schlotzhauer 2006.
+52 Parlama 2000. 59 Oakley et al. 1997; Denoyelle et al. 2005; Oakley and Pa-
+53 Panvini and Giudice 2003. lagia 2009.
+54 Cohen 2006. 60 Lapatin 2008.
+
+2009] GREEK VASE PAINTING 605
+Fig. 4. Attic black-figure Panathenaic prize amphora: a, Athena; b, Quadriga with driver. Athens,
+National Archaeological Museum, inv. no. 452 (courtesy National Archaeological Museum, Athens).
+in 2001 in Sicily (Catania, Caltanissetta, Gela, Cama- developed, which is still a basis for dating Attic figured
+rina, Vittoria, and Syracuse), with the theme “Greeks, pottery. It is the Attic figured pottery found in deposits
+Barbarians, and Attic Ceramics,”61 and the four noted that is often one of the most important elements used
+above that were organized by the Bayerische Akademie for dating those deposits and that, in turn, is used to
+der Wissenschaft and published as Beihefte to the Ger- date the other objects found in them. The chronology
+man CVA series. Among those whose proceedings have of Attic black-gloss, for example, is highly dependent
+not yet appeared but are being prepared for publica- on the black- and red-figure pottery found in the de-
+tion are a symposium on interpreting images held in posits used to create its chronology.63
+Bern in 2007 and another in Brussels in 2006 on the Beazley’s methodology has often been misunder-
+shape and uses of Greek vases.62 stood. Scholars have thought that it was directly de-
+rived from that of the art historian Giovanni Morelli
+attribution and painters
+(1816–1891), who attributed unsigned paintings to
+The 19th century saw the first attempts to attribute individual hands on the basis of the idiosyncratic man-
+vases to individual artistic hands. At first scholars used ner in which various details were drawn.64 Beazley, who
+primarily the signed vases as their starting point, but never mentioned Morelli in his work, does seem to
+the work of Sir John Davidson Beazley changed that. have derived his approach from German scholars, such
+He devoted his life to attributing thousands of un- as Hartwig.65 Indeed, a comparison of the language
+signed Athenian vases to individual hands on the basis and drawings of Beazley’s earliest article on a painter
+of the style of drawing, thereby creating a much better that he christened the Kleophrades Painter66 and
+understanding of how Attic black-figure and red-figure Hartwig’s Die griechischen Meisterschalen makes clear this
+61 Three of the projected four volumes have appeared (Giu- 2006.
+dice and Panvini 2003, 2006, 2007). The fourth is forthcoming. 63 Sparkes and Talcott 1970, 43, 45–6.
+62 “Komplex Bilder: Ancient Iconography Revisited,” Uni- 64 E.g., Kurtz 1985; Whitley 1997.
+versity of Bern, August 2007; “Shapes and Uses of Greek Vases 65 Williams 1996, 241–42.
+(7th–1st Centuries B.C.),” L’Université Libre Bruxelles, April 66 Beazley 1910.
+
+606 JOHN H. OAKLEY [AJA 113
+influence.67 Beazley himself acknowledged Hartwig in ers.73 This is not the place to repeat all the arguments
+this article, as well as Hauser and Furtwängler. We do and assertions, but suffice it to say that the critiques have
+best, then, not to connect Beazley’s approach directly not kept scholars, both young and old, from continuing
+with Morelli but with Hartwig, who, along with other to produce very useful scholarship of this nature.
+German scholars, followed a long tradition starting Indeed, recent scholarship demonstrates this to be
+in the late 1840s of making attributions to add to the the case, for the study of individual artists continues.
+lists of signed vases. Monographs on the Attic Sabouroff Painter, Achilles
+There is a tendency by some scholars not trained in Painter (fig. 5), Sotades Painter, Epiktetos, Makron,
+attribution to trivialize Beazley’s methodology, reduc- and the Boeotian red-figure artist, the Argos Painter,
+ing it to something as simple as comparing anatomical have appeared, in addition to two monographs on the
+details.68 This is partially because Beazley never wrote Meleager Painter, a red-figure artist, and two on the
+a specific study focused solely on his methodology. Theseus Painter, a black-figure artist.74 Studies of the
+Rather, one must consult his early articles focusing Codrus Painter, Syriskos, and Skythes are in progress,
+on individual vase painters, particularly those on the among others.75 These kinds of monographs have all
+Berlin Painter, the Achilles Painter, and the Antimenes developed from simple lists of vases and discussions
+Painter, for a clear picture of how he worked.69 These of an artist’s style to broader studies that can, among
+articles show both that Beazley looked for systems of other things, attempt to reconstruct the workshop in
+rendering forms consisting of many details, not just one which the artist worked or reflect on how the images
+or two, in order to assign vases to an artist, and that the produced by the artist relate to the culture of the time
+way drapery and realia-antiquaria were drawn was just in which they were produced and the audience(s) the
+as important as the anatomical details.70 Attribution is painters wished to address.
+hard work and requires close examination and good Both major and minor Laconian black-figure art-
+visual recall, so it is not something that all can do well ists are reconsidered in Stibbe’s supplement to his
+and not something done quickly and easily by those Lakonische Vasenmaler des sechsten Jahrhunderts v. Chr., as
+untrained. Not only does attribution bring life to the are a group of Attic red-figure painters in Mannack’s
+pottery industry by revealing artistic personalities, but The Late Mannerists in Athenian Vase-Painting.76 Kluiver
+it also is an “enabling tool” that enhances the study of analyzes a group of Attic black-figure painters in his
+other areas, such as excavation pottery, trade, images, The Tyrrhenian Group of Black-Figure Vases.77 The paint-
+and pottery production. It can, for example, help de- ers of Etrusco-Corinthian figured vases are the focus
+termine trade patterns by indicating where different of Szilágyi’s magnum opus.78 Individual artists are the
+pottery workshops sent their wares or allow us to de- subjects of major articles, such as Neeft’s on the Co-
+termine if the pottery in one deposit was the work of rinthian Painter of Vatican 73 or Denoyelle’s on the
+one artist and therefore likely a set of pottery bought Proto-Attic Analatos Painter.79 Other articles focus
+at one point in time.71 Beazley’s lists of thousands of on a particularly important vase (or vases) by a vase
+vases attributed to various painters, classes, and groups painter. McPhee’s study of a bell krater by the Telos
+is one of the great achievements of classical archaeol- Painter with Herakles and Bousiris illustrates this type
+ogy, a fact appreciated even by his detractors.72 well.80 New painters continue to be discovered,81 and
+In the late 1980s and the 1990s, the value of attri- new attributions are made, most notably Giudice’s rich
+bution and continuing work in Beazley’s legacy were book on Attic ceramics in Magna Graecia from the sec-
+debated. The criticisms of, for example, Whitley and ond half of the fifth century B.C.E.82 Sadly, however,
+Turner were rebutted by Williams, me, and several oth- Kerameus, a series devoted to studies of the individual
+67 Hartwig 1893. (Epiktetos); Fritzilas 2006 (Theseus Painter); Avronidaki 2007
+68 E.g., Shanks 1996, 32. (Argos Painter).
+69 Beazley 1911, 1914, 1922, 1927. 75 Avramidou’s (2005) dissertation has been revised and ac-
+70 Well demonstrated in Kurtz and Beazley 1983. cepted for publication as a monograph by the University of
+71 For some other examples, see Oakley 1998, 211; 1999, 289. Wisconsin Press. Seth Pevnick (UCLA) is writing a dissertation
+72 ABV; ARV 2; Paralipomena. on Syriskos and Skythes.
+73 Contra Beazley: Whitley 1997; Turner 2000. Pro Beazley: 76 Mannack 2001; Stibbe 2004.
+Williams 1996; Oakley 1998, 1999, 2004a (all with further ref- 77 Kluiver 2003.
+erences to other works dealing with attribution). 78 Szilágyi 1992, 1998.
+74 Hoffmann 1997 (Sotades); Kunisch 1997 (Makron); Oak- 79 Denoyelle 1996, pls. 13–19; Neeft 2000.
+ley 1997 (Achilles Painter); Kavvadias 2000 (Sabouroff Paint- 80 McPhee 2006.
+er); Curti 2001 (Meleager Painter); Kathariou 2002 (Meleager 81 E.g., İren 2006.
+Painter); Borgers 2004 (Theseus Painter); Paléothodoros 2004 82 Giudice 2007.
+
+2009] GREEK VASE PAINTING 607
+other aspects of the Siana cups, including ornament,
+iconography, and painters. Bentz’s volume concerns
+itself primarily with the relationship of the vases with
+the Panathenaic games and the archaeological con-
+texts of these amphoras. There has been a recent spate
+of interest in epinetra (ceramic coverings to protect
+the knee and lower thigh when working wool), three
+books within a three-year span, all of which concern
+themselves with the relationship between the shape
+and the decoration.86 This kind of inquiry between
+shape and decoration has become popular, ever since
+Scheibler’s ground-breaking article about the pictures
+on amphoras, as Kreuzer’s analysis of the Horse-Head
+amphoras and Schmidt’s recent study of the pictures on
+white lekythoi, pyxides, choes, and hydriai illustrate.87
+Other studies reflect on the relationship of a shape
+in one fabric to that in another.88 Broader in scope is
+Papanastasiou’s book on the relationship between Attic
+red-figure and black-gloss vessels in the fourth century
+B.C.E., in which she compares 14 different shapes.89
+It was Bloesch’s ground-breaking study of the indi-
+vidual potters of Attic black- and red-figure cups that
+led to detailed studies of individual shapes, their pot-
+ters, and workshops.90 His methodology involved plac-
+ing lead wire against the vase to capture the profile,
+Fig. 5. Women handing garment to girl by the Achilles Paint- which he then traced onto paper. After comparing
+er. Attic white-ground lekythos. New York, The Metropolitan the fine details of potting, he attributed the vases to
+Museum of Art, inv. no. 54.11.7 (© The Metropolitan Mu-
+individual potter’s hands. His student, Lezzi-Hafter,
+seum of Art; Dodge Fund 1954).
+carried on his tradition by using his methodology to
+identify the potters of the workshops of the Schuvalov
+Painter and the Eretria Painter.91 Lezzi-Hafter pushed
+artists, has come to an end with Kunisch’s Makron and the methodology of attribution further by attributing
+Mommsen’s Exekias I.83 It is noteworthy that many the ornament on many of the vases from these work-
+scholars writing monographic studies of vase painters shops (fig. 7) to individual hands, different from those
+are young Greek excavators who know how important of the figure painters. This combined approach has
+an understanding of Greek painted pottery is to dating its fullest expression in Kunze-Götte’s reconstruction
+and understanding what they have excavated. of the Kleophrades Painter’s black-figure workshop,
+which she calls the Atalanta Workshop.92 Ornament is
+shape, ornament, and workshops
+the subject of several studies, such as Kunze-Götte’s on
+The study of individual shapes has a long tradition in myrtle and Kunisch’s on the leafy zigzag pattern.93
+classical archaeology, and it continues unabated today. Other scholars, meanwhile, focused their study of
+Brijder’s third volume of his career-long study of the profile drawings on a single shape, as did Philippaki
+Siana cups (fig. 6) is a sterling example,84 as is Bentz’s in her monograph on the Attic stamnos.94 Other ex-
+volume on Panathenaic amphoras (see fig. 4).85 Brijder amples include Becker’s analysis of Attic pelikai from
+analyzes both the development of the shape and many the last quarter of the sixth century to ca. 480 B.C.E.
+83 Kunisch 1997; Mommsen 1997b. 89 Papanastasiou 2004.
+84 Brijder 2000. 90 Bloesch 1940.
+85 Bentz 1998. 91 Lezzi-Hafter 1976, 1988.
+86 Badinou 2003; Mercati 2003; Heinrich 2006. 92 Kunze-Götte 1992; see also her recent comments on the
+87 Scheibler 1987; Kreuzer 1998; Schmidt 2005. study of ornament and workshops (Kunze-Götte 2002).
+88 Sisto (2006) concludes that the Apulian fl at-footed stam- 93 Kunisch 2005; Kunze-Götte 2006.
+nos was not modeled on Attic red-fi gure stamnoi but Etruscan 94 Philippaki 1967.
+bronze stamnoi; see also Oakley 2009.
+
+608 JOHN H. OAKLEY [AJA 113
+Fig. 6. Black-figure Siana cup by the Griffin-Bird Painter. Greek, 545 B.C.E., earthenware with slip and p ainted
+decoration, (with handles) 11.1 x 25.4 cm (4$ x 10 in.). Madison, Chazen Museum of Art, University of
+Wisconsin–Madison, inv. no. 1985.96 (courtesy Chazen Museum of Art, University of Wisconsin–Madison;
+Gift of Mr. and Mrs. Arthur J. Frank).
+and Roberts’ study of the Attic pyxis.95 Nor was this chronology in addition to helping us reconstruct an-
+approach limited to Attic pottery.96 The study of indi- cient pottery workshops. Meanwhile, several volumes
+vidual potters continues, as illustrated by Mommsen’s of the Lexicon Vasorum Graecorum (LVG), the standard
+work on the potter Amasis, Kluiver’s on the Tyrrhenian reference work for the Greek names of the forms of
+Group, and Tosto’s on Nikosthenes.97 Greek vases, have appeared since 1992. Volume 5,
+Complementing these studies of shape are those which ends with the entry for Epheperion, is the most
+that focus on the functions of individual forms. An recent product of the philological project.100 Typically,
+important conference was held in Brussels in 2006 on the entry for each Greek name includes variations of
+this subject, the proceedings of which are now being the name, the form and function of the vase, materi-
+prepared for publication. Important topics explored als from which the vase is made, geographical area in
+at the conference included the study of capacity and which the vase was used, the Latin name for it, citations
+what it can tell us about the use of a vase and its users, of the name in ancient texts, and bibliography.
+and what archaeological context can tell us about the
+chronology and classification systems
+users of a particular shape, notably their gender, age,
+and social status. The conference was sponsored by In the 1980s, a series of studies by Vickers and Fran-
+the Archaeological Research Center (CReA) of the cis attempted to change dramatically the chronology
+Free University of Brussels (ULB), which has recently for Greek archaic art—including pottery—that was
+been an important center of activity in the study of first established by Langlotz in 1920.101 Although their
+pottery. Its Web site has a handy calculator for deter- proposed down-dating of about 50 years found little
+mining capacity.98 support, they performed the extremely useful func-
+Important advances in the field include the publi- tion of forcing scholars to reexamine the evidence.
+cation of a greater number of profile drawings, which This was done by several scholars but perhaps most
+are necessary for studying shape and identifying pot- notably by Shear, whose thorough, excellent examina-
+ters. New techniques for making these drawings are tion of all the deposits in the Agora connected with
+being introduced, including the use of a CT scanner.99 the Persian sack of Athens in 480 B.C.E. verified the
+Detailed studies of shape, as of painters, allow us to old chronology and put the extreme views of Vickers
+develop an even more closely knit and dependable and Francis to rest.102
+95 Becker 1977; Roberts 1978. see http://ww2.unime.it/lexiconvasorumgraecorum/.
+96 E.g., Schneider-Herrmann 1980. 101 Langlotz 1920. For the pottery, see esp. Francis and Vick-
+97 Mommsen 1997a; Tosto 1999; Kluiver 2003. ers 1988.
+98 http://lisa.ulb.ac.be/capacity/. 102 Shear 1993; see also Cook (1989), who reviews the vari-
+99 Koens and Jansen 1999. ous proposals of the pair with criticisms.
+100 Radici Colace 2005. For information about the project,
+
+2009] GREEK VASE PAINTING 609
+bilinguals (fig. 8), have been discovered at Miletus and
+are decorated partly in the Wild Goat Style and partly
+in Fikellura. This hybrid decoration indicates that we
+are dealing with one fabric that exhibits a continuum
+between two styles of decoration, not two fabrics as pre-
+viously thought.106 This discovery and others have led
+Kerschner and Schlotzhauer, for example, to propose
+a new and more flexible classification system for East
+Greek pottery that is based both on the place and re-
+gion of production and on chronological periods and
+phases.107 Two articles about the earliest Klazomenian
+sarcophagi will be published shortly by Hürmüzlü,
+who demonstrates by the use of excavated examples
+that the production of these painted containers began
+100 years earlier than previously thought.108 We know
+of at least one vase painter, the Borelli Painter, who
+decorated Klazomenian sarcophagi, and most likely
+others did as well.109
+inscriptions
+Originally, Greek figured vases were thought to
+be Etruscan, but in the mid 18th century, scholars
+recognized that the inscriptions on many of them
+were in Greek (see fig. 2), which indicated that they
+originated in Greece and Greek colonies in Italy. Ever
+Fig. 7. Drawing of the floral ornament by Lezzi-Hafter’s third since then, the inscriptions have been of interest to
+ornamental hand in the EAM workshop. Attic red-figure scholars, and a number of new important studies have
+squat lekythos by the Medias Painter. Ruvo, Jatta Collection,
+been published during the last 15 years. Most notable
+inv. no. 1538 (drawing by A. Lezzi-Hafter).
+are Wachter’s monograph on inscriptions on non-
+Attic vases before 400 B.C.E. and Johnston’s addenda
+to his monumental Trademarks on Greek Vases.110 The
+This is not to say, however, that some scholars were latter updates what is the only comprehensive source
+not convinced that some alterations to the old scheme for the various graffiti and dipinti found on painted
+were needed, most notably Tölle-Kastenbein, who al- Greek vases, often on the bottom of their foot (fig. 9)
+tered slightly (ranging from five to 15 years) the sty- and so normally not visible. Johnston’s study of these
+listic dates of objects from the Late Archaic and Early marks adds much to our understanding of Greek com-
+Classical periods.103 Suggestions for slight alterations merce, for he notes that certain trademarks are asso-
+to the old chronology continue to be made. Rotroff, ciated primarily or solely with vases by certain artists
+for example, argues that the beginning of Attic red- or with certain sites. Wachter’s book also provides a
+figure should be down-dated from 530–525 B.C.E. by corpus and commentary that updates the non-Attic
+10 years because it does not show up in Agora deposits examples in Kretschmer’s standard work on vase in-
+until then.104 There are also the minor adjustments for scriptions, which is now more than a century old.111
+the dating of individual vases that continue to emerge Immerwahr’s Attic Script provides a good survey of Attic
+from the study of individual painters or potters.105 inscriptions,112 and a PDF version of his preliminary
+New discoveries of East Greek pottery, most notably Corpus of Attic Vase Inscriptions (CAVI) is available on-
+at Miletus, have changed our understanding of vari- line.113 Wachter is now preparing a definitive corpus
+ous fabrics. For example, several vases, the so-called for publication (Attic Vase Inscriptions) that is based on
+103 Tölle-Kastenbein 1983; see also Neer 2002, 186–205. 109 Cook and Dupont 1998, 128.
+104 Rotroff 2009. 110 Wachter 2001; Johnston 2006.
+105 E.g., Kreuzer 1997b; Fellmann 2002. 111 Kretschmer 1894.
+106 Schlotzhauer 2007, pls. 37–9. 112 Immerwahr 1990.
+107 Kerschner and Schlotzhauer 2005. 113 http://www.unc.edu/~hri/Inscriptions.pdf.
+108 Hürmüzlü (forthcoming [a], [b]).
+
+610 JOHN H. OAKLEY [AJA 113
+Fig. 8. Drawing of the “Aphrodite-Schale.” Milesian bilingual (Miletus Z 01.15.3 – Z 01.70.2 – Z 02.20.3 – Z 02.56.1)
+(drawing by H. Grönwald).
+Immerwahr’s work.114 A complete study is still needed A host of articles have been written on individual in-
+of the inscriptions on South Italian figured vases.115 scriptions or groups of them, and an entire issue of the
+Also useful is Maggiani’s corpus of Attic vases with journal Métis is devoted to the subject.120 Some articles
+inscriptions to Etruscan deities, which suggests that simply report new finds with inscriptions, such as the
+there was interplay in many cases between the scene amazing collection from Pistiros, which features both
+depicted on the vase and the specific cult to which it Greek and Thracian names;121 others feature a wide
+was dedicated.116 Work on ostraka continues,117 as does range of approaches, from the purely philological to
+work on the prosopography of Attic vase painters and those suggesting various levels for the interpretation of
+potters.118 Many inscriptions on Greek vases appear in inscriptions and the figured scenes they accompany: in
+various reference works, including Threatte’s magnum other words, they discuss how figures and words work
+opus on the grammar of Attic inscriptions.119 New vase together in unison to create a nuanced image.122 Even
+inscriptions of importance are published in the Supple- the use of nonsense inscriptions is analyzed with re-
+mentum Epigraphicum Graecum (SEG). spect to the scenes in which they are found.123 Potters
+114 http://pages.unibas.ch/avi/home.html. 120 Métis 13 (1998).
+115 Schmidt 2003. 121 Domaradzka 2005.
+116 Maggiani 1997. 122 E.g., Métis 13 (1998); Lissarrague 1999; see also Steiner
+117 Brenne 2001; Siewert and Brenne 2002. 2007.
+118 E.g., Cromey 1998. 123 E.g., Jubier 1998; see also Immerwahr 2006.
+119 Threatte 1980–1996.
+
+2009] GREEK VASE PAINTING 611
+and painters’ names and kalos inscriptions still remain
+popular subjects, and new evidence about the ancient
+prices for vases continues to be discovered and dis-
+cussed.124 In general, since the 1990s, we have seen a
+major renaissance in the study of vase inscriptions.
+technical studies
+Technical studies of painted pottery began in
+earnest in the 1920s with the publication of early
+experiments attempting to reproduce Athenian black-
+gloss.125 Richter, moreover, put to use her training as a
+potter and combined it with literary and archaeologi-
+cal evidence to reconstruct as thoroughly as possible
+the ancient Athenian art of making pottery.126 The fol-
+lowing decades saw a growing number of publications
+presenting scientific analysis of both black-gloss and
+intentional red glosses, and in 1965 the first edition of
+Noble’s The Techniques of Painted Attic Pottery was pub-
+lished;127 it became the standard study for decades on
+how an Athenian painted vase was made. Fig. 9. Dipinti on bottom of vase. Attic red-figure neck
+amphora attributed to the Tyszkiewicz Painter, ca. 480 B.C.E.,
+Important recent work includes that of another
+earthenware. Baltimore, The Walters Art Museum, inv. no.
+potter, Schreiber, whose book substantially enlarged
+48.58. (© The Walters Art Museum).
+our understanding of the step-by-step process of pot-
+ting the various shapes used in ancient Athenian vase
+painting.128 Important also is Papadopoulos’ Hesperia
+supplement, which looks at the debris from Early products made in them.131 Great progress has been
+Iron Age (and later) Athenian pottery workshops in made with decorated pottery from East Greece in par-
+the Agora and analyzes what this debris tells us about ticular, where, for example, neutron activation analysis
+pottery production in ancient Athens.129 Preliminary (NAA) of recent finds from the Sanctuary of Apollo at
+drawings, clay analysis, pigment analysis, ancient re- Emecik has revealed a previously unknown East Dorian
+pairs, drawing tools, and kiln firings are some aspects Fikellura Ware.132 Fakes are still being unmasked by
+of the manufacturing process that have drawn atten- the use of thermoluminescence testing.133
+tion recently.130 Among the many scientific techniques The catalogue of the exhibition The Colors of Clay:
+used are (1) analysis of the chemical composition of Special Techniques in Athenian Vases and the papers pub-
+clay and other materials by a scanning electron micro- lished from the symposium connected with it present
+scope with an energy dispersive X-ray attached (SEM- new information about the technical processes in-
+EDX); (2) micromorphological analysis employing a volved in making Athenian pottery.134 Color has now
+transmission electron microscope (TEM); (3) induc- become an important subject for research in classical
+tively coupled plasma emission spectroscopy; (4) X-ray archaeology. Koch’s book on early Greek painting is
+diffraction (XRD) analysis of pigments and clays; and very useful, and Koch-Brinkmann’s monograph has
+(5) experimental archaeology. Some studies allow us made a substantial contribution to our understand-
+to better define the locations of workshops and the ing of the colors used on Attic white-ground lekythoi
+124 E.g., Johnston 1999; Shapiro 2004, fi gs. 1.1–1.4; Villa- 130 For some examples, see Papadopoulos et al. 1998 (draw-
+nueva Puig 2007. ing tools); Böhr 2002 (preliminary drawing); Pfi sterer-Haas
+125 See Aloupi-Siotis (2008, 113–14) for the history of schol- 2002 (repairs); Kahn and Wissinger 2008 (kiln fi rings); Wal-
+arship on Attic black-gloss. ton et al. 2008 (clay analysis).
+126 Richter 1923. 131 E.g., Mirti et al. (2004) assign to Locri Epizephiri some
+127 Noble 1965. A second edition appeared in 1988 (Noble groups of red-fi gure vases once thought to be made in Sic-
+1988). ily; see also the results for East Greek pottery in Akurgal et al.
+128 Schreiber 1999. 2002; Villing and Schlotzhauer 2006.
+129 Papadopoulos (2003), among other fi ndings, concludes 132 Attula 2006.
+that the Agora was the orginal location of the Kerameikos pot- 133 E.g., Fontannaz 1999.
+ters’ quarters. 134 Cohen 2006; Lapatin 2008.
+
+612 JOHN H. OAKLEY [AJA 113
+and their relationship to lost monumental Greek helped pioneer this subfield. An important contribu-
+wall paintings.135 Some vase paintings have long been tion is his comparative study of the distribution pat-
+recognized as reflections of lost wall and panel paint- terns of Attic Haimonian cup skyphoi with silhouette
+ings, but we are now learning that some of the actual decoration, Attic coral-red ribbed phialai, and cups of
+materials used in the white-ground technique, such as the Class of Agora P 10359 (fig. 10), all of which are
+those for the individual colors, are actually the same as found primarily in and around Athens and the mar-
+used in wall paintings. In general, scientific archaeol- ginal regions of the Mediterranean.142 He interprets
+ogy is increasingly playing a critical role in the study the first as products for an unsophisticated market that
+of ancient ceramics, including Greek figured vases. preferred wares in a more primitive technique than
+One impediment to this kind of research, however, is red-figure and the others as vessels that appealed to
+the cost of many scientific procedures. The reluctance buyers attracted by their allusion to goldwork of the
+of many authorities in charge of antiquities to allow Persian East. Stissi, however, has correctly pointed out
+sampling, sometimes because of the rarity of the type that we need to be cautious about interpreting such
+of vase involved, also has a dampening effect on this finds as truly representative of the ancient distribu-
+research. Therefore, in some cases, it is not currently tion pattern.143
+known if these scientific results are statistically valid A particularly fine and extremely important study
+and the results truly indicative of the entire picture. In that uses context to help understand trade is Reusser’s
+other cases, however, such as when comparing samples Vasen für Etrurien.144 He analyzes the various archaeo-
+of one type of pottery with a database, a small number logical contexts for the use of Attic pottery in sixth-
+of samples is not such a problem. and fifth-century B.C.E. Etruria and draws a number
+of important conclusions, including: (1) only a very
+trade and economy
+low percentage of the pottery found in household de-
+Because pottery is nearly indestructible, it is the posits is Attic and, to judge from their shapes, was used
+single most common object preserved and thereby primarily for banqueting; (2) Attic pottery found in
+extremely important for the study of ancient trade.136 sanctuaries was used as offerings, cultic ware, and for
+Cook’s stimulating yet sobering article about the role sacred banquets and was present at all types of sanc-
+and value of Greek painted pottery in the study of an- tuaries—both inland and coastal; (3) Attic pottery was
+cient trade and economy resulted in a growing interest not restricted to the elites; and (4) the shape of the
+in this area of research.137 Questions of how and where vase, not the subject matter depicted on it, was of pri-
+the vases were produced, distributed, and used and mary importance to the Etruscan customer.
+how they were perceived and valued by their local cli- Several broad overviews of the nature of the pottery
+ents have headed the list recently. Indicative of the in- trade and the trading value of pottery have appeared
+creased interest in these problems was the publication in the last 15 years that have countered the arguments
+in 1999 of the international colloquium “Céramique of Gill, who would see figured pottery as nothing more
+et peinture grecques: Modes d’emploi.”138 Sections of than ship ballast.145 Most are now agreed that although
+other major publications also point to this interest: the trade in figured pottery was not always a major ele-
+the congress at Kiel in 2003, “Griechische Keramik in ment of commerce, it was nonetheless profitable.
+kulturellen Kontext”;139 the 2003 catalogue of the ex- A current subject of hot debate is whether Athenian
+hibition held in Mariemont and Avignon, Le vase grec vase painters decorated their products with their pur-
+et ses destins;140 and the first volume of the Cahiers du chasers—primarily the Etruscans—in mind, or if they
+Corpus Vasorum Antiquorum France dedicated to studies painted primarily for an Athenian audience.146 Two ar-
+about the purchasers of the vases.141 ticles with the same title but with different viewpoints
+Commonly studied are the distribution patterns of a on the subject appear in the same collection of essays:
+particular type of painted vase based on its shape, ori- Greek Vases: Images, Contexts and Controversies.147 There,
+gin of manufacture, and mode of decoration. Shefton Marconi argues that many a popular scene is generic
+135 Koch 1996; Koch-Brinkmann 1999. 143 Stissi 1999.
+136 Osborne 1996. 144 Reusser 2002. For some other examples, see also the pa-
+137 Cook 1959. pers in Rouillard and Verbanck-Piérard 2003; Schmaltz and
+138 Villanueva Puig et al. 1999. The colloquium, which was Söldner 2003; Bentz and Reusser 2004.
+held in Paris, was dedicated to Francois Villard. 145 E.g., Osborne 1996; Salmon 2000.
+139 Schmaltz and Söldner 2003. 146 A useful review of the debate is found in Avramidou
+140 Rouillard and Verbanck-Piérard 2003. 2006, 574–75; Lynch 2009, 160.
+141 de La Genière 2006a. 147 Marconi 2004a.
+142 Shefton 1999.
+
+2009] GREEK VASE PAINTING 613
+zone north of the Alps.153 Shipwrecks with Greek pot-
+tery add to this picture.154 Still other studies offer new
+examples of imported vases made specifically for sanc-
+tuary use. For example, Pipili, in her publication of
+the Laconian pottery from the Artemis sanctuary on
+Samos, presents the first Laconian black-figure two-
+handled mugs known from anywhere (fig. 13), in
+addition to several rare black-figure chalices.155 Also
+important are the analyses of imported Greek painted
+pottery (in one fabric or many) at a particular site or
+region; good examples of this kind of study include
+Tuna-Nörling’s thorough analysis of the trade in Attic
+black-figure to the East, Posamentir’s overview of East
+Greek pottery found at Berezan, and Fless’ study of
+fourth-century Attic red-figure imported around the
+Mediterranean and Black seas.156 Also noteworthy are
+inquiries that focus on the distribution of the products
+from a single workshop. Jubier-Galinier, for example,
+Fig. 10. Attic coral-red cup attributed to the Class of Agora P
+demonstrates how widely dispersed around the Medi-
+10359. Polis Chrysochous, Cyprus, inv. no. R 36163/P 011110
+terranean the products of the workshop of the Dios-
+(courtesy J. Padgett).
+phos and Haimon painters were.157
+images
+in nature so as to appeal to different audiences, while Already in the 18th century, the pictures on the
+Osborne maintains that they were made primarily with vases were what attracted the primary attention of
+Athenian audiences in mind.148 Lewis, however, argues scholars and collectors, and describing and interpret-
+that many of the vases were made with the Etruscan ing these images were their primary goals. Literary
+market in mind.149 The truth probably lies somewhere sources normally served as the basis for their conclu-
+between the two extremes, namely that although many sions, but often they over- or misinterpreted the im-
+painters did not draw scenes with the Italian market in ages. Their tendency was to view the vase paintings as
+mind, some certainly did, the Perizoma Group being illustrations of Greek texts. This approach—despite
+the best example (fig. 11).150 That Attic potters made its long history in vase painting scholarship—has now
+vases for a specific foreign market is evidenced by the for the most part abated.
+figured wares they potted employing foreign shapes: Much of the late 19th and the 20th centuries were
+these include Cypro-jugs, Nikosthenic amphoras, and devoted to the study of iconography and iconology.
+kyathoi based on Etruscan bucchero models, as well as This combined approach consists normally of first
+Apulian-style nestorides and Thracian-style mugs (fig. collecting all the known depictions of a particular
+12) and beakers.151 Surprisingly, although there are subject and analyzing how its composition changed
+numerous studies about the distribution and meaning over time and in various parts of the Mediterranean
+of Attic painted pottery in many areas of the Mediter- world (iconography), followed by an attempt to ex-
+ranean, Greece itself has been largely ignored.152 plain the historical, cultural, symbolic, social, politi-
+Several other studies have focused more on the cal, or artistic reasons for these changes—that is, the
+actual process of distribution in specific areas, such deeper significance of the scene (iconology). Simon,
+as Pape’s exemplary study of the role the Etruscans Boardman, and their students, as well as Shapiro, are
+and the Massiliotes played in the commerce of Greek some of the leading practitioners of this traditional
+products (most notably ceramics) in the central east approach. They injected new life into this kind of
+148 Marconi 2004b; Osborne 2004a; see also Osborne 2001, 155 Pipili 2001. Gerry Schaus (pers. comm. 2009) tells me that
+277; 2004b. chalices have also been found among the large quantity of La-
+149 Lewis 2003. conian pottery found at the Aphrodite sanctuary in Miletus.
+150 Shapiro 2000. For other examples, see Osborne 2001, 278. 156 Tuna-Nörling 1995, 101–49; 2002; Fless 2002; Posamen-
+151 See, most recently, de La Genière 2006b; Oakley 2009. tir 2006. For other examples, see Sabattini 2000.
+152 Paléothodoros 2007, 168–70, 181–82; Bentz 2009, 16. 157 Jubier-Galinier 2003. For other examples, see Sabattini
+153 Pape 2000. 2000.
+154 Rouillard and Verbanck-Piérard 2003, 119–31.
+
+614 JOHN H. OAKLEY [AJA 113
+study by integrating iconography, history, and poli-
+tics with archaeology. The numerous studies sparked
+by the approach taken in Boardman’s seminal 1972
+article, in which he first argued that the tyrant Peisis-
+tratos identified himself with the hero Herakles, is a
+good example.158
+Traditional studies continue in full force and still
+dominate the field. Gebauer’s book on animal sacri-
+fices, Kefalidou’s study of victorious athletes (fig. 14),
+Moraw’s monograph on maenads, Schäfer’s analysis of
+symposium scenes, and Schultz’s study of depictions of
+the Athenian apobates race are all excellent recent ex-
+amples of this kind of work.159 Two monographs discuss
+the same subject—workshop scenes.160 Other studies fo-
+cus on specific iconographic elements on Greek vases,
+such as snakes or depictions of statues (there are also
+two monographs on the latter);161 and still others iden-
+tify for the first time various types of realia-antiquaria
+such as the depiction of an ichneumon or previously
+undocumented events such as a picture of a man strik-
+Fig. 11. Symposium scene (above) and boxers (below). Attic ing coins.162 Several articles present new depictions of
+black-figure stamnos attributed to the Michigan Painter and subjects already known, such as the Trojan Horse.163
+the Perizoma Group. Würzburg, Martin von Wagner Museum,
+Others present radically new interpretations of well-
+inv. no. L 328 (courtesy I. Wehgartner).
+known images such as Mayor’s intriguing suggestion
+that an ancient fossil was the source of inspiration for
+the depiction of the monster threatening Heisone on
+a Corinthian krater in Boston.164 Clearly, the images
+themselves are still fruitful ground for research.
+Of tremendous value in studying the images in vase
+paintings is the publication of the Lexicon Iconographi-
+cum Mythologiae Classicae (LIMC), an approximately 30-
+year project to document the iconography of ancient
+Greek, Etruscan, and Roman art, including painted
+Greek vases. This is without a doubt the single most
+important and influential project of its generation in
+classical archaeology, resulting not only in eight mas-
+sive double volumes plus indices but also numerous
+dissertations and other publications. A supplementary
+volume has just appeared.
+Political, social, and cultural institutions and events
+are credited by other authors with influencing the
+choice of subject and the way it is depicted. Bun-
+drick’s monograph on classical images of musicians
+(fig. 15), for example, connects the new interest in
+depicting musical performance with developments in
+Fig. 12. Thracians. Attic red-figure Thracian-style mug by the
+Eretria Painter. Sozopol, Archaeological Museum, inv. no. fifth-century music,165 while Neer looks at the manner
+261 (courtesy A. Lezzi-Hafter and D. Nedev). in which contemporary political and social discourse
+158 Boardman 1972. For some recent examples, see Drou- 161 De Cesare 1997; Oenbrink 1997; Grabow 1998.
+gou 2000; Neer 2002; Shapiro 2004, fi gs. 1.1–1.4. 162 Chamay 2002 (coins); Fritzilas 2003 (ichneumon).
+159 Kefalidou 1996; Schäfer 1997; Moraw 1998; Gebauer 163 Reichert-Südbeck 2000.
+2002; Schultz 2007. 164 Mayor 2000.
+160 Vidale 2002; Hadzidimitriou 2005. 165 Bundrick 2005.
+
+2009] GREEK VASE PAINTING 615
+derived from literary studies, to explain certain types
+of scenes or elements that would have been difficult
+to understand fully otherwise. Thus, Steiner uses nar-
+ratology, information theory, semiotics, and structural
+linguistics to explain how repetition conveys meaning,
+and Stansbury-O’Donnell deploys structural analysis,
+Lacanian psychoanalytic theory, gender theory, and
+ritual theory to explain spectator figures.172 One av-
+enue that is emerging and seems particularly fruitful
+is the study of metaphors and similes, both how a par-
+ticular scene can serve as a metaphor or simile for an-
+other scene and how the same metaphors and similes
+are used in vase painting as in literature. A good ex-
+ample is Barringer’s study of hunting scenes, in which
+Fig. 13. Birds (above) and animals (below). Laconian black-
+she convincingly demonstrates how in both literature
+figure two-handled mug. Samos, Samos Archaeological
+Museum, inv. no. 4014 (Pipili 2001, fig. 62a). and vase painting, hunting serves as a metaphor for
+sexual pursuit, taking note of the motifs lifted from
+hunting scenes and placed in vase paintings of sexual
+influenced Late Archaic and Early Classical Athenian pursuit (fig. 16).173
+vase painting.166 More and more scholars are now turning to the
+The publication of La Cité des images ushered in the study of genre or everyday life scenes, particularly
+so-called Paris-Lausanne School, which took a new and those involving women, rather than of mythological
+innovative approach to interpreting vase paintings,
+one based on anthropology and structural linguistics
+that compared the basic elements of Greek culture
+with those of primitive cultures.167 They see the lan-
+guage of imagery as a system of communication that
+tells us what Athenians valued, as expressed through
+their visual culture. Leaders of this school include Lis-
+sarrague, Bérard, Frontisi-Ducroux, and Schnapp. Af-
+ter a burst of publications by them and their followers,
+the last 10 years have seen a decrease in these publi-
+cations. The school seems to be less active and not to
+have produced a young following in France and Swit-
+zerland, although some German scholars are adopt-
+ing this approach in some of their work.168 Still, the
+founders continue to make important contributions,
+and one might point out here Schnapp’s book on the
+hunt, Frontisi-Ducroux’s monograph on metamorphi-
+sizing figures, and Lissarrague’s glossy book on Greek
+vases,169 as well as a number of very useful articles, such
+as Lissarrague’s recent study of shield devices.170
+Perhaps the most enduring contribution of the
+Paris-Lausanne School was to inspire other scholars to
+Fig. 14. Victorious horse with jockey, trainer, and perhaps own-
+investigate vase paintings using a variety of theoretical
+er and his son. Attic black-figure Panathenaic prize amphora
+approaches. Cohen’s excellent collection of essays on
+attributed to the Mastos Painter. Nauplion, Archaeological
+“Otherness” is a good example.171 Other scholars draw Museum, Glymenopoulos Collection, inv. no. 1 (H. Wagner;
+on a number of theoretical approaches, many of them DAI Athens, neg. ARG 204).
+166 Neer 2002. 171 Cohen 2000.
+167 Bron et al. 1984. 172 Stansbury-O’Donnell 2006; Steiner 2007.
+168 von den Hoff and Schmidt 2001. 173 Barringer 2001. Ferrari was a pioneer in this approach
+169 Schnapp 1997; Lissarrague 2001; Frontisi-Ducroux 2003. (e.g., Ferrari 2002).
+170 Lissarrague 2007.
+
+616 JOHN H. OAKLEY [AJA 113
+Fig. 15. Seated man playing a barbiton. Attic red-figure skyphos by the Eucharides Painter. Mainz,
+Mainz University, inv. no. 113 (courtesy K. Junker).
+scenes.174 Many of these genre scenes have formerly Tragedy and its relationship to images on Greek pot-
+been interpreted as illustrating the oppressed nature tery continue to be a popular field of inquiry (fig. 18).
+of a woman’s life in ancient Athens, but some scholars The exact nature of the relationship between the two
+are now putting a more positive spin on these pictures has long been debated, ranging from those who see a
+and interpreting them as idealizations of the female direct influence of Attic tragedy on the images to those
+contributions to the household.175 Basic questions, who see virtually none. Taplin’s beautifully illustrated
+such as “are all female nudes hetairai?” are being de- Pots and Plays suggests a logical middle-of-the-road ap-
+bated anew,176 and sex and gender in the vase paint- proach that interprets the pictures as informed by the
+ings continue to be popular subjects for research.177 In plays.180 Also useful is Todisco’s La ceramic figurata a
+general, an increasing number of scholars no longer soggetto tragico in Magna Grecia e in Sicilia, although it
+see the images merely as illustrations of ancient life is very expensive.181 Comedy and Greek vase paintings
+but as cultural constructs that have their own language have also been the subjects of a number of inquiries,
+that needs to be decoded so as to understand the so- including Rothwell’s study of animal choruses.182
+cial and cultural values and beliefs that they reflect. Other scholars have taken different approaches.
+Sourvinou-Inwood, who sadly died prematurely, was For example, the relationship of subject to the shape
+one of the leaders of this concept, her work much it decorates is featured in several studies.183 Söldner
+influenced by French structuralism and semiotics.178 explores the iconography of the early workshops of
+Scenes of myth, although receiving less attention, are Lucanian red-figure vase painting, thereby focusing on
+still the subject of some studies, such as Hedreen’s in- the iconographical relationships of different artists.184
+sightful Capturing Troy, which investigates the narra- The representation of emotion is the subject of a good
+tive function of landscape in scenes of the Trojan War article by Tsingarida.185 Humor in Greek vase painting
+(fig. 17), Isler-Kerényi’s important book on Dionysos is considered in two recent books;186 the art of imita-
+in archaic imagery, and Carpenter’s Dionysian Imagery tion in another.187 Muth looks at depictions of violence
+in Fifth-Century Athens.179 in her Gewalt im Bild, the first volume in the new series
+174 E.g., Lewis 2002; Sutton 2009. 181 Todisco 2003.
+175 E.g., Bundrick 2008. 182 Rothwell 2007.
+176 E.g. Kreilinger 2006; see also Kreilinger 2007. 183 E.g., Shapiro 1997; Oakley 2004b; Schmidt 2005.
+177 E.g., Lear and Cantarella 2008. 184 Söldner 2007.
+178 E.g., Sourvinou-Inwood 1995. 185 Tsingarida 2001.
+179 Carpenter 1997; Hedreen 2001; Isler-Kerényi 2001. 186 Walsh 2008; Mitchell 2009.
+180 Taplin 2007. 187 Steinhart 2004.
+
+2009] GREEK VASE PAINTING 617
+Image and Context.188 Future volumes featuring primarily
+vase paintings include one on depictions of monsters
+and another on ancient laughter.189 More traditional
+subjects include narration and the analysis of a single
+important figured pot, such as the articles about the
+Pella hydria and the Chigi vase, and the monographs
+on the Niobid krater and the François vase.190
+historiography and reception
+The last 15 years have seen a burst of interest in his-
+toriography and reception, with some scholars clearly
+specializing in one or the other. The interest in the
+historiography of Greek vases is connected to the grow-
+ing attention devoted to the history of archaeology and
+how public and private collections were formed, the
+latter spurred on by the problem of the market in illicit
+antiquities. This interest in studying the history of the
+field dovetails with similar trends in classical studies,
+highlighted by the founding of the International Journal
+of the Classical Tradition in 1994. Similarly among art
+historians, the 1980s saw new interest in studying the
+history of collecting that resulted in the establishment
+of the Journal of the History of Collections in 1989. Fig. 16. Courtship scene with hunting motifs. Attic black-
+figure amphora by the Painter of Berlin 1686. London,
+The histories of several vase collections, including
+British Museum, inv. no. 1865.11–18.39 (© The Trustees of
+some in Berlin and in German universities, have been
+the British Museum).
+published; there are also publications on the history
+of early collections that no longer exist, including the
+collection of the Duke of Noia.191 In some cases, the vase paintings).195 Denoyelle, Benedetto Benedetti, and
+collections from an entire region are evaluated, as in Masci are currently organizing an international group
+De Paoli’s article on Venetian collections.192 Also im- of scholars to form the Lasimos Project, whose aim is to
+portant are publications discussing the dispersal of old create an interactive database for the history of Greek
+collections, such as the part of the Campana Collection vases, particularly collections that hold Greek vases.
+that went to French museums and the vases acquired by A program on the history of the restoration of Greek
+the Louvre from the Canino Collection.193 Probably the vases connected with the Lasimos Project is planned
+most significant recent work in this area is Nørskov’s under the aegis of Brigitte Bourgeois.
+book, sections of which trace post–World War II trends Investigations into 19th-century archives are pro-
+in collecting and the art market, with a special focus on ducing important studies that allow us in some cases
+both the buyers and the sellers.194 Jenkins, Lyons, Masci, to put vases back into their contexts. In the case of
+and Denoyelle have also been leaders in this subfield. Sarti’s study of the Campana Collection, it is into their
+Masci has published one important monograph on original museum setting; this is also the case with the
+the letters concerning collecting sent to the antiquar- recent exhibition in Atlanta and Paris that has reunit-
+ian Anton Francesco Gori and another on the Vatican ed the collection of Empress Josephine. Montanaro
+collection and Giovanni Battista Passeri (the author of has been able to reestablish the archaeological con-
+the three-volume Picturae Etruscorum in vasculis: Nunc texts for some of the vases from Ruvo, including en-
+primum in unum collectae, explicationibus et dissertationibus tire tomb groups containing Attic and South Italian
+inlustratae, one of the earliest “picture books” of Greek painted pottery.196
+188 Muth 2008. Contexts in Eighteenth-Century Naples 19(2).
+189 Wannagat 2009; Winkler-Horacek 2009. 192 De Paoli 2006.
+190 Denoyelle 1997 (Niobid krater); Stansbury-O’Donnell 193 Nadalini 1998; Giroux 2002.
+1999 (narration); Drougou 2000 (Pella hydria); Hurwit 2002 194 Nørskov 2002.
+(Chigi vase); Torelli 2007 (François vase). 195 Passeri 1767–1775; Masci 2003, 2008.
+191 Kästner 2002; Lyons 2002; Schiering 2002. For Naples, 196 Sarti 2001; Denoyelle and Descamps-Lequime 2007;
+see also The Journal of the History of Collections, Special Issue: An- Montanaro 2007.
+tiquarianism, Museums and Cultural Heritage. Collecting and Its
+
+618 JOHN H. OAKLEY [AJA 113
+Fig. 17. Briseis led away. Attic red-figure skyphos by Makron. Paris, Musée du Louvre, inv. no. G 146 (courtesy J.-L. Martinez).
+
+2009] GREEK VASE PAINTING 619
+Fig. 18. Scene very likely influenced by Euripides’ Melanippe. Apulian red-figure volute krater by
+the Underworld Painter. Atlanta, Carlos Museum, Emory University, inv. no. 1994.1 (courtesy
+J. Gaunt).
+The history of research on Greek vase painting has dam, and Picard-Cajun shows the influence of Greek
+likewise interested scholars. Rouet has been a leader in vases on the work of the French painter Jean-Auguste-
+this subfield. His monograph comparing the conflict- Dominique Ingres.199 Indispensible for an understand-
+ing approaches of the French scholar Edmond Pottier ing of Hamilton and his collections is the landmark
+and the Englishman John Beazley is a very significant exhibition catalogue Vases and Volcanoes.200 Broader
+contribution to our understanding of the intellectual subjects include Bonova’s contribution on the influ-
+history of the study of Greek painted pottery.197 ence of Greek vases on Spanish art of the 18th and 19th
+The catalogue for the exhibition Le vase grec et ses centuries.201 Interesting studies appearing elsewhere
+destins is a valuable source of information about the include Hillert’s examination of the manufacture of
+reception of Greek vase painting.198 Interest in this modern Greek imitations of ancient Greek vases and
+area results from the fact that Greek vases were highly Lindner’s synopsis of the painted Greek vases found in
+sought after in the 18th and 19th centuries (the time the paintings of Lawrence Alma Tadema, a Dutch-born
+when the major cemeteries in Campania, Apulia, and English painter (1836–1912).202 Of particular note is
+Etruria were opened), and vase paintings greatly in- Arnold’s study of the amazing paintings and mosaics in
+fluenced neoclassical design and the decorative arts. the early 20th-century French Riviera Villa Kérylos that
+Articles about the reception of Greek vases cover a are primarily inspired by Greek vase paintings.203
+range of objects, including wall painting, panel paint-
+other publications
+ing, pottery, and mosaics. For example, Kulke dem-
+onstrates how the publication of the collections of Sir Painted Greek vases are the primary subject of
+William Hamilton influenced the interior decoration other types of publications. Festschrifts honoring vase
+of the Cabinet Étrusque in the Stadtschloss in Pots- painting specialists, such as Dietrich von Bothmer, or
+197 Rouet 2001. 201 Bonova 2003.
+198 Rouillard and Verbanck-Piérard 2003. 202 Lindner 2003; Hillert 2003–2004.
+199 Kulke 2003; Picard-Cajun 2003, 2006. 203 Arnold 2003.
+200 Jenkins and Sloan 1996.
+
+620 JOHN H. OAKLEY [AJA 113
+volumes in honor of colleagues who are no longer has developed rapidly and appears likely to develop
+with us, including Eleni Hatzivassilou, are one type;204 even more rapidly in the future are the history of col-
+textbooks, handbooks, and collected essays are oth- lections, the intellectual history of the discipline, the
+ers. Prominent among these are Sparkes’ collection reception of Greek figured vases, and scientific anal-
+of essays, The Red and the Black, the second edition of yses. The use of science has recently revealed much
+Coldstream’s Greek Geometric Pottery, Cook and Dupont’s about East Greek pottery, and more and more testing
+East Greek Pottery, and Boardman’s Early Greek Vase Paint- will be done on painted Greek pottery in the foresee-
+ing.205 The last is the final handbook in Boardman’s able future to determine, among other things, both
+extremely useful series on Greek vase painting, which how and where the vases were made.
+is now further complimented by his textbook over- Symposia on Greek ceramics have also become very
+view, The History of Greek Vases.206 A particularly lovely popular and are often large international undertak-
+and learned general book is Tiverios’ volume for the ings. The publication of the papers from them has
+Greek publisher Ekdotike Athenon’s series on Greek provided substantial and timely new information. Im-
+Art, Αρχαία Αγγεία; and for those students interested portant Internet-based information, such as that sup-
+primarily in iconography, Woodford’s general intro- plied by the Beazley Archive, has become extremely
+duction to reading pictures, Images of Myth in Classical rich and helpful. Unfortunately, interest among au-
+Antiquity, is a must.207 Very informative is von Bothmer’s thorities in charge of individual collections to provide
+article on forgeries of Greek vases.208 For South Italian on the Internet illustrations of the vases in the collec-
+vase painting, Schauenburg’s recently completed series tions under their care appears to be waning. This reluc-
+is a mine of information.209 Finally, mention should be tance, coupled with the need for thorough publication
+made of useful overviews of the Greek pottery found of these collections with full descriptions and profile
+in one particular region, such as Domínguez and Sán- drawings by experts in Greek pottery, are obvious rea-
+chez’s book on Greek pottery from the Iberian Pen- sons why the CVA project needs to continue.
+insula during the Archaic and Classical periods and In short, the field of Greek vase painting remains
+Mannack’s recent Addenda to Haspels’ monumental a very healthy and diverse one, but there still remains
+work on Attic black-figure lekythoi.210 much to do. For example, more Internet-based mate-
+rial needs to be developed and catalogues of small, less
+conclusion
+accessible collections need to be published. There also
+As we have seen, much is happening in the field needs to be more scientific analyses of different fabrics
+of Greek vase painting, and there is a rich variety of and their constituent materials. There is a great need
+discourse. The number of publications about Greek for additional research on the history of collecting and
+figured vases increases nearly every year, and the vast the reception of Greek vases; such research offers ex-
+majority continues to reflect the more traditional cellent opportunities for interdisciplinary work. Too
+forms of publications and of interpretation. These many excavators do not publish their finds or make
+include excavation reports, catalogues, conference them available to other scholars, and that problem
+proceedings, exhibition catalogues, handbooks, Fest- needs to be redressed. This is exacerbated by the fact
+schrifts, and studies on individual vase painters or sub- that in some countries, the study of excavation pottery
+jects. Nevertheless, some changes are being made in is not encouraged or financially supported. Neverthe-
+the format of these traditional forms of publications, less, all in all, research on Greek vase painting remains
+such as the increased use of profile drawings in cata- one of the cornerstones of the study of Greek art and
+logues; and new theoretical models based on literary archaeology, and it presents numerous old, new, dif-
+and anthropological theory are employed ever more ferent, and interesting research opportunities for all,
+frequently in the study and interpretation of the im- from graduate students to well-established scholars.
+ages on the vases.
+In the last 15 years, there has been a substantial in- department of classical studies
+crease of interest in several areas, including the inscrip- the college of william and mary in
+tions found on vases, trade, economy, shape, and the virginia
+use of context. Other areas, such as chronology and williamsburg, virginia 23187-8795
+attribution, remain static. Areas in which an interest jxoakl@wm.edu
+204 Clark and Gaunt 2002; Kurtz et al. 2008. 207 Tiverios 1996; Woodford 2003.
+205 Sparkes 1996; Boardman 1998; Cook and Dupont 1998; 208 von Bothmer 1998.
+Coldstream 2008. 209 Schauenburg 1999–2008.
+206 Boardman 2001. 210 Domínguez and Sánchez 2001; Mannack 2006.
+
+2009] GREEK VASE PAINTING 621
+Works Cited Symposion zu den Panathenäischen Preisamphoren. Rauischhol-
+zhausen 25.11.–29.11.1998. Mainz: Philipp von Zabern.
+Akurgal, M., M. Kerschner, H. Mommsen, and W.-D. Nie- Bentz, M., and U. Kästner, eds. 2007. Konservieren oder
+meier. 2002. Töpferzentren der Ostägäis: Archäometrische Restaurieren: Die restaurierung griechischer Vasen von der
+und archäologische Untersuchungen zur mykenischen, geome- Antike bis heute. Beihefte zum CVA Deutschland 3. Mu-
+trischen und archaischen Keramik aus Fundorten in West- nich: C.H. Beck.
+kleinasien. Ergänzungshefte zu den Jahresheften des Bentz, M., and C. Reusser, eds. 2004. Attische Vasen in
+Österreichischen Archäologischen Instituts 3. Vienna: etruskischem Kontext: Funde aus Häusern und Heiligtümern.
+Österreichisches Archäologisches Institut. Beihefte zum CVA Deutschland 2. Munich: C.H. Beck.
+Albersmeier, S. 2008. The Walters Art Museum: The Art of An- Bloesch, H. 1940. Formen attischer Schalen von Exekias bis zum
+cient Greece. Baltimore and London: Philip Wilson. Ende des Strengen Stils. Bern: Benteli.
+Aloupi-Siotis, E. 2008. “Recovery and Revival of Attic Vase- Boardman, J. 1972. “Herakles, Peisistratos and Sons.”
+Decoration Techniques: What Can They Offer Archae- RA:57–72.
+ological Research?” In Papers on Special Techniques in ———. 1998. Early Greek Vase Painting: 11th–6th Centuries
+Athenian Vases, edited by K. Lapatin, 113–28. Malibu: BC. London: Thames & Hudson.
+The J. Paul Getty Museum. ———. 2001. The History of Greek Vases: Potters, Painters and
+Arnold, A. 2003. Villa Kérylos: Das Wohnhaus als Antikenrekon- Pictures. London: Thames & Hudson.
+struktion. Munich: Biering & Brinkmann. Böhr, E. 2002. “Vorzeichnungen.” In Vasenforschung und
+Association Suisse d’Archéologie Classique. 1996. Vasen- Corpus Vasorum Antiquorum: Standortbestimmung und Per-
+forschung von der Schweiz aus gesehen Stand und Perspektiven: spektiven, edited by M. Bentz, 43–50. Beihefte zum CVA
+Table ronde Bern, 16 November 1996. Fribourg: Association Deutschland 1. Munich: C.H. Beck.
+Suisse d’Archéologie Classique. Bonova, I. 2003. “La céramique grecque dans l’art espag-
+Attula, R. 2006. “Archaic Greek Plates from the Apollo nol des XVIIIe et XIXe s.” In Le vase grec et ses destins, ed-
+Sanctuary at Emecik, Knidia.” In Naukratis: Greek Diver- ited by P. Rouillard and A. Verbanck-Piérard, 257–74.
+sity in Egypt, edited by A. Villing and U. Schlotzhauer, Munich: Biering & Brinkmann.
+85–92. London: British Museum Press. Borgers, O. 2004. The Theseus Painter: Style, Shapes and Ico-
+Avramidou, A. 2005. “The Codrus Painter: An Iconographi- nography. Allard Pierson Series 16. Amsterdam: Allard
+cal Study.” Ph.D. diss., Johns Hopkins University. Pierson Museum.
+———. 2006. “Attic Vases in Etruria: Another View on the Brenne, S. 2001. Ostrakismos und Prominenz in Athen: Attische
+Divine Banquet Cup by the Codrus Painter.” AJA 110(4): Bürger des 5. Jhs. v. Chr. auf den Ostraka. Tyche Suppl. 3.
+565–79. Vienna: Holzhausen.
+Avronidaki, C. 2007. Ο ζωγράφος του Άργου: Συμβολή στην Brijder, H.A.G., ed. 1984. Ancient Greek and Related Pottery:
+έρευνα της βοιωτικής ερυθρόμορφης κεραμικής στο Β’ Proceedings of the International Vase Symposium in Amsterdam,
+μισό του 5ου αιώνα π.Χ. Athens: Ministry of Culture, 12–15 April 1984. Allard Pierson Series 5. Amsterdam:
+Archaeological Receipts Fund. Allard Pierson Museum.
+Badinou, P. 2003. La laine et le parfum: Épinetra et alabastres. ———. 2000. Siana Cups III: The Red-Black Painter, Griffin-Bird
+Forme, iconographie et fonction: Recherche de céramique attique Painter and Siana Cups Resembling Lip-Cups. Allard Pierson
+feminine. Louvain: Peeters. Series 13. Amsterdam: Allard Pierson Museum.
+Barringer, J.M. 2001. The Hunt in Ancient Greece. Baltimore: Bron, C., F. Lissarrague, C. Bérard, J.-L. Durand, A. Schnapp,
+The Johns Hopkins University Press. and F. Frontisi-Ducroux. 1984. La Cité des images: Religion
+Beazley, J.D. 1910. “Kleophrades.” JHS 30:38–68. et société en Grèce antique. Lausanne: Nathan.
+———. 1911. “The Master of the Berlin Amphora.” JHS 31: Bundrick, S.D. 2005. Music and Image in Classical Athens.
+276–95. Cambridge: Cambridge University Press.
+———. 1914. “The Master of the Achilles Amphora in the ———. 2008. “The Fabric of the City: Imaging Textile Pro-
+Vatican.” JHS 34:179–226. duction in Classical Athens.” Hesperia 77:283–334.
+———. 1922. “Citharoedus.” JHS 42:70–98. Carpenter, T. 1997. Dionysian Imagery in Fifth-Century Ath-
+———. 1927. “The Antimenes Painter.” JHS 47:63–92. ens. Oxford: Oxford University Press.
+Becker, R.-M. 1977. Formen attischer Peliker von der Pionier- Chamay, J. 2002. “La frappe de la monnaie.” In Essays in
+Gruppe bis zum Beginn der Frühklassik. Böblingen: Codex- Honor of Dietrich von Bothmer, edited by A.J. Clark and J.
+Verlag. Gaunt, 69–72. Allard Pierson Series 14. Amsterdam: Al-
+Bentz, M. 1998. Panathenäische Preisamphoren: Eine athenische lard Pierson Museum.
+Vasengattung und ihre Funktion vom 6.–4. Jahrhundert v. Choremi-Spetsieri, A., and A. Zarkadas. 2006. The Paul and
+Chr. AntK Beiheft 18. Basel: Vereinigung der Freunde Alexandra Canellopoulos Museum: Ancient Art. Athens: Paul
+Antiker Kunst. and Alexandra Canellopoulos Foundation.
+———. 2002a. “Zur Geschichte des CVA.” In Vasenforschung Clark, A.J., and J. Gaunt, eds. 2002. Essays in Honor of Diet-
+und Corpus Vasorum Antiquorum: Standortbestimmung und rich von Bothmer. Allard Pierson Series 14. Amsterdam:
+Perspektiven, edited by M. Bentz, 9–15. Beihefte zum CVA Allard Pierson Museum.
+Deutschland 1. Munich: C.H. Beck. Cohen, B., ed. 2000. Not the Classical Ideal: Athens and the
+———, ed. 2002b. Vasenforschung und Corpus Vasorum An- Construction of the Other in Greek Art. Leiden: Brill.
+tiquorum: Standortbestimmung und Perspektiven. Beihefte ———. 2006. The Colors of Clay: Special Techniques in Athe-
+zum CVA Deutschland 1. Munich: C.H. Beck. nian Vases. Malibu: The J. Paul Getty Museum.
+———. 2009. “Attic Red-Figure Pottery from Olympia.” In Coldstream, J.N. 2008. Greek Geometric Pottery: A Survey of Ten
+Athenian Potters and Painters. Vol. 2, edited by J.H. Oakley Local Styles and Their Chronology. 2nd ed. Exeter: Bristol
+and O. Palagia, 11–17. Oxford: Oxbow. Phoenix Press.
+Bentz, M., and N. Eschbach, eds. 2001. PANATHENAÏKA: Connor, P., and H. Jackson. 2000. A Catalogue of Greek Vases
+
+622 JOHN H. OAKLEY [AJA 113
+in the Collection of the University of Melbourne at the Ian Pot- Fellmann, B. 2002. “Zur Chronologie des Tleson Malers.” In
+ter Museum of Art. Melbourne: Macmillan. Vasenforschung und Corpus Vasorum Antiquorum: Standort-
+Cook, R.M. 1959. “Die Bedeutung der bemalten Keramik bestimmung und Perspektiven, edited by M. Bentz, 111–21.
+für den griechischen Handel.” JdI 74:114–23. Beihefte zum CVA Deutschland 1. Munich: C.H. Beck.
+———. 1972. Greek Painted Pottery. 2nd ed. London: Methuen. Ferrari, G. 2002. Figures of Speech: Men and Maidens in Ancient
+———. 1989. “The Francis-Vickers Chronology.” JHS 109: Greece. Chicago: The University of Chicago Press.
+164–70. Ferrari, G., C.M. Nielsen, and K. Olson. 1998. The C lassical
+———. 2000. “Excavation and the Antiquities Trade.” In Collection: The David and Alfred Smart Museum of Art, The
+Periplous: Papers on Classical Art and Archaeology Presented to University of Chicago. Chicago: The David and Alfred
+Sir John Boardman, edited by G.R. Tsetskhladze, A.J.N.W. Smart Museum of Art and the University of Chicago.
+Prag, and A.M. Snodgrass, 68–9. London: Thames & Fless, F. 2002. Rotfigurige Keramik als Handelsware: Erwerb
+Hudson. und Gebrauch attischer Vasen im mediterranen und pontischen
+Cook, R.M., and P. Dupont. 1998. East Greek Pottery. Lon- Raum während des 4. Jhs v. Chr. Rahden: Marie Leidorf.
+don: Routledge. Fontannaz, D. 1999. “Falsare humanum est: Un atelier de
+Cromey, R. 1998. “Some Names on a Cup by Makron: Et- faussaires en Italie méridionale.” Ostraka 8:35–98.
+ymology and Louvre G 148.” In Qui miscuit dulci: Fest- Francis, E.D., and M. Vickers. 1988. “The Agora Revisted:
+schrift Essays for Paul Lachlan MacKendrick, edited by G. Athenian Chronology c. 500–450 B.C.” BSA 83:143–67.
+Schmeling and J.D. Mikalson, 95–113. Wauconda, Ill.: Fritzilas, S.A. 2003. “Ichneumon und Hund auf einem Sky-
+Bolchazy-Carducci. phos des Malers von Philadelphia 5481.” In Griechische
+Curti, F. 2001. La bottega del Pittore di Meleagro. Rome: Gior- Keramik im kulturellen Kontext: Akten des Internationalen
+gio Bretschneider. Vasen-Symposions in Kiel vom 24. bis 28.9.2001 veranstalt-
+De Cesare, M. 1997. Le statue in immagine: Studi sulle raffigu- et durch das Archäologische Institut der Christian-Albrechts-
+razioni di statue nella pittura vascolare greca. Rome: L’Erma Universität zu Kiel, edited by B. Schmaltz and M. Söldner,
+di Bretschneider. 136–39. Münster: Scriptorium.
+de La Genière, J., ed. 2006a. Les clients de la céramique grecque: ———. 2006. Ο ζωγράφος του Θησέα: Η αττική αγγειογραφία
+Actes du colloque de l’Académie des Inscriptiones et Belles-Lettres. στην εποχή της νεοσύστατης αθηναϊκής δημοκρατίας.
+Paris, 30–31 janvier 2004. Cahiers du CVA France 1. Par- Athens: Η εν Αθήναις Αρχαιολογική Εταιρεία.
+is: De Boccard. Frontisi-Ducroux, F. 2003. L’homme-cerf et la femme-araignée: Fig-
+———. 2006b. “Clients, potiers et peintres.” In Les clients ures grecques de la métamorphose. Paris: Gallimard.
+de la céramique grecque: Actes du colloque de l’Académie des Gebauer, J. 2002. Pompe und Thysia: Attische Tieropferdarstel-
+Inscriptiones et Belles-Lettres, Paris, 30–31 janvier 2004, ed- lungen auf schwarz- und rotfigurigen Vasen. Eikon 7. Mün-
+ited by J. de La Genière, 9–15. Cahiers du CVA France 1. ster: Ugarit-Verlag.
+Paris: De Boccard. Giroux, H. 2002. “Les acquisitions du Louvre aux ventes
+Denoyelle, M. 1996. “Le Peintre d’Analatos: Essai de syn- Canino.” In Essays in Honor of Dietrich von Bothmer, edited
+thèse et perspectives nouvelles.” AntK 39:71–87. by A.J. Clark and J. Gaunt, 127–35. Allard Pierson Series
+———. 1997. Le cratère des Niobides. Paris: Réunion des Mu- 14. Amsterdam: Allard Pierson Museum.
+sées Nationaux. Giudice, F., and R. Panvini, eds. 2003. Il greco, il barbaro e la
+Denoyelle, M., and S. Descamps-Lequime. 2007. The Eye ceramica attica: Immaginario del diverso, processi di scambio e
+of Josephine: The Antiquities Collection of the Empress in the autorappresentazione degli indigeni. Vol. 2. Rome: L’Erma
+Musée du Louvre. Atlanta and Paris: High Museum and di Bretschneider.
+Musée du Louvre. ———, eds. 2006. Il greco, il barbaro e la ceramica attica: Immag-
+Denoyelle, M., E. Lippolis, M. Mazzei, and C. Pouzadoux, inario del diverso, processi di scambio e autorappresentazione
+eds. 2005. Actes de la table ronde organisée par l’École fran- degli indigeni. Vol. 3. Rome: L’Erma di Bretschneider.
+çaise de Rome en collaboration avec la Soprintendenza per i ———, eds. 2007. Il greco, il barbaro e la ceramica attica: Immag-
+beni archeologici della Puglia et le Centre Jean Bérard de Naples inario del diverso, processi di scambio e autorappresentazione
+(Naples, Centre Jean Bérard, 30 novembre–2 décembre 2000). degli indigeni. Vol. 4. Rome: L’Erma di Bretschneider.
+Naples: Centre Jean Bérard. Giudice, G. 2007. Il tornio, la nave, le terre lontane: Ceramografi
+De Paoli, M. 2006. “Immagini di vasi: Raffigurazioni di ce- attici in Magna Grecia nella seconda metà del V sec. a.C. rotte
+ramica attica e italiota nelle collezioni venete dal XVI e vie di distribuzione. Rome: L’Erma di Bretschneider.
+al XIX secolo.” Eidola 3:69–89. Godart, L., and S. De Caro. 2007. Nostoi: Capolavori ritro-
+Deutscher Archäologischen-Verband. 1979. Vasenforschung vati. Roma, Palazzo del Quirinale, Galleria di Alessandro
+nach Beazley: Bericht vom Symposium des Deutschen Archäolo- VII, 21 dicembre 2007–2 marzo 2008. Rome: Segretariato
+gen-Verbandes, Tübingen, 24.–26.11.1978. Mainz: Vorstand Generale della Presidenza della Repubblica.
+des Verbandes. Grabow, E. 1998. Schlangenbilder in der griechischen schwarz-
+Domaradzka, L. 2005. “Greek Classical and Hellenistic Graf- figurigen Vasenkunst. Münster: Scriptorium.
+fiti from Thrace (6th/5th–3rd C. BC).” In Stephanos ar- Güntner, G. 1997. Mythen und Menschen: Griechische Vasen-
+chaeologicos in honorem professoris Ludmili Getov, edited by kunst aus einer deutschen Privatsammlung. Mainz: Philipp
+K. Rabadzhiev and M. Milcheva, 296–307 (in Bulgarian). von Zabern.
+Studia Archaeologica Universitatis Serdicensis Suppl. 4. Hadzidimitriou, A. 2005. Παραστάσεις εργαστηρίων και
+Sofia: Presses Universitaires St. Kliment Okhridski. εμπορίου στην εικονογραφία των αρχαϊκών και κλασικών
+Domínguez, A.J., and C. Sánchez. 2001. Greek Pottery from χρόνων. Athens: Ministry of Culture, Archaeological Re-
+the Iberian Peninsula: Archaic and Classical Periods. Edited ceipts Fund.
+by G.R. Tsetskhladze. Leiden: Brill. Hartwig, P. 1893. Die griechischen Meisterschalen der Blüthezeit
+Drougou, S. 2000. “Krieg und Frieden im Athen des späten des strengen rothfigurigen Stiles. Stuttgart: W. Spemann.
+5. Jahrhunderts v. Chr. Die rotfigurige Hydria aus Pella.” Hedreen, G. 2001. Capturing Troy: The Narrative Functions
+AM 115:147–216. of Landscape in Archaic and Early Classical Greek Art. Ann
+
+2009] GREEK VASE PAINTING 623
+Arbor: The University of Michigan Press. Kästner, U. 2002. “Zur Geschichte der Berliner Vasen-
+Heesen, P. 1996. The J.L. Theodor Collection of Attic Black- sammlung.” In Vasenforschung und Corpus Vasorum An-
+Figure Vases. Allard Pierson Series 10. Amsterdam: Allard tiquorum: Standortbestimmung und Perspektiven, edited by
+Pierson Museum. M. Bentz, 133–44. Beihefte zum CVA Deutschland 1.
+Heinrich, F. 2006. Das Epinetron: Aspekte der weiblichen Munich: C.H. Beck.
+Lebenswelt im Spiegel eines Arbeitsgeräts. Rahden: Marie Kathariou, K. 2002. Το εργαστήριο του ζωγράφου του
+Leidorf. Μελεάγρου και η εποχή του Παρατηρήσεις στην Aττική
+Hemelrijk, J.M. 2004. Review of CVA Marathon 1 Greece 7. κεραμική του πρώτου τετάρτου του 4ου αι. π.Χ. Thessa-
+BABesch 79:212–13. loniki: University Studio Press.
+Hillert, A. 2003–2004. “‘Antike’ griechische Vasen aus ak- Kavvadias, G.G. 2000. Ο ζωγράφος του Sabouroff. Athens:
+tueller Produktion: Strategien der Hersteller und Er- Ministry of Culture, Archaeological Receipts Fund.
+wartungen postmoderner Betrachter.” Hephaistos 21–22: Kefalidou, E. 1996. ΝΙΚΗΤΗΣ: Εικονογραφική μελέτη του
+201–24. αρχαίου ελληνικού αθλητισμού. Thessaloniki: Aristotle
+Hoffmann, H. 1997. Sotades: Symbols of Immortality on Greek University of Thessaloniki.
+Vases. Oxford: Oxford University Press. Kerschner, M., and U. Schlotzhauer. 2005. “A New Clas-
+Hugues d’Hancarville, P.F. 1766–1776. Collection of Etrus- sification System for East Greek Pottery.” Ancient West
+can, Greek and Roman Antiquities from the Cabinet of the Hon. and East 4(1):1–56.
+Wm. Hamilton. 4 vols. Naples: F. Morelli. Kluiver, J. 2003. The Tyrrhenian Group of Black-Figure
+Hürmüzlü, B. Forthcoming (a). “Definition, Beigaben und Vases: From the Athenian Kerameikos to the Tombs of South
+Chronologie der frühesten Gruppe Klazomenischer Sar- Etruria. Amsterdam: Dutch Archaeological and Histori-
+kophage aus Klazomenai. 1. Nachahmungen von Hol- cal Society.
+zkisten.” JdI 123. Knigge, U. 2005. Der Bau Z. Kerameikos 17(1–2). Munich:
+———. Forthcoming (b). “Definition, Beigaben und Chro- Hirmer.
+nologie der frühesten Gruppe Klazomenischer Sar- Koch, N.J. 1996. De picturae initiis: Die Anfänge der griechisch-
+kophage aus Klazomenai. 2. Ein Sarkophag in Hausform en Malerei im 7. Jahrhundert v. Chr. Munich: Biering &
+mit Ekphora Szene.” JdI 123. Brinkmann.
+Hurwit, J.M. 2002. “Reading the Chigi Vase.” Hesperia 71: Koch-Brinkmann, U. 1999. Polychrome Bilder auf weissgrun-
+1–22. digen Lekythen: Zeugen der klassischen griechischen Malerei.
+Immerwahr, H.R. 1990. Attic Script: A Survey. Oxford: Ox- Munich: Biering & Brinkmann.
+ford University Press. Koens, H.F.W., and R.J. Jansen. 1999. “Computed Tomogra-
+———. 2006. “Nonsense Inscriptions and Literacy.” Kadmos phy and Ancient Ceramics: A New Approach.” In Proceed-
+25:136–72. ings of the XVth International Congress of Classical Archaeology,
+Iozzo, M. 2002. La Collezione Astarita nel Museo gregoriano Amsterdam, July 12–17, 1998, edited by R.F. Docter and
+etrusco. Vol. 2, pt. 1, Ceramica attica a figure nere. Vatican: E.M. Moormann, 223–24. Allard Pierson Series 12. Am-
+Monumenti Musei e Gallerie Pontificie. sterdam: Allard Pierson Museum.
+İren, K. 2006. “Ein neuer nordionischer Maler.” AM 121: Kreilinger, U. 2006. “To Be or Not To Be a Hetaira: Female
+105–25. Nudity in Classical Athens.” In Images and Gender: Con-
+Isler-Kerényi, C. 2001. Dionysos nella Grecia arcaica: Il con- tributions to the Hermeneutics of Reading Ancient Art, edited
+tributo delle immagini. Pisa and Rome: Istituto Editoriali by S. Schroer, 229–37. Orbis Biblicus et Orientalis 220.
+e Poligrafici Internazionali. Fribourg and Göttingen: Academic Press and Vanden-
+Jenkins, I., and K. Sloan. 1996. Vases and Volcanoes: Sir Wil- hoeck & Ruprecht.
+liam Hamilton and His Collection. London: The British ———. 2007. Anständige Nacktheit: Körperpflege, Reinigung-
+Museum Press. sriten und das Phänomen weiblicher Nacktheit im archaisch–
+Johnston, A.W. 1999. “Directed Trade: Two Epigraphi- klassischen Athen. Rahden: Marie Leidorf.
+cal Problems.” In Céramique et peinture grecques: Modes Kretschmer, P. 1894. Die griechischen Vaseninschriften ihrer
+d’emploi. Actes du colloque international, École du Louvre, Sprache nach untersucht. Gütersloh: C. Bertelsmann.
+26–27–28 avril 1995, edited by M.-C. Villanueva Puig, Kreuzer, B. 1997a. Die attisch schwarzfigurige Keramik aus dem
+F. Lissarrague, P. Rouillard, and A. Rouveret, 397–401. Heraion von Samos. Samos 23. Bonn: Rudolf Habelt.
+Paris: Mars. ———. 1997b. “Frühschwarzfigurige Chronologie und der
+———. 2006. Trademarks on Greek Vases: Addenda. Oxford: KX-Maler.” In Athenian Potters and Painters: The Confer-
+Oxbow. ence Proceedings, edited by J.H. Oakley, W.D.E. Coulson,
+Jubier, C. 1998. “De l’usage des pseudo-inscriptions chez le and O. Palagia, 337–44. Oxford: Oxbow.
+peintre de Sappho, du signe au sens.” Métis 13:57–73. ———. 1998. “Untersuchungen zu den attischen ‘Pfer-
+Jubier-Galinier, C. 2003. “L’Atelier des peintres Diosphos dekopfamphoren.’” BABesch 73:95–114.
+et de Haimon.” In Le vase grec et ses destins, edited by P. Kulke, K. 2003. “La création du ‘Cabinet Étrusque’ de Pots-
+Rouillard and A. Verbanck-Piérard, 79–89. Munich: dam et l’influence de la publication des collections de
+Biering & Brinkmann. Sir William Hamilton sur la décor intérieur autour de
+Kahn, L.C., and J.C. Wissinger. 2008. “Re-Creating and Fir- 1800.” In Le vase grec et ses destins, edited by P. Rouillard
+ing a Greek Kiln.” In Papers on Special Techniques in Athe- and A. Verbanck-Piérard, 245–56. Munich: Biering &
+nian Vases, edited by K. Lapatin, 129–38. Malibu: The J. Brinkmann.
+Paul Getty Museum. Kunisch, N. 1996. Erläuterungen zur griechischen Vasenmaler-
+Kaltsas, N. 2004. Agon: National Archaeological Museum, 15 ei: 50 Hauptwerke der Sammlung antiker Vasen in der Ruhr-
+July–31 October 2004. Athens: Kapon. Universität Bochum. Cologne: Böhlau.
+Kaltsas, N., and A. Shapiro. 2008. Worshiping Women: Ritual ———. 1997. Makron. Kerameus 10. Mainz: Philipp von
+and Reality in Classical Athens. New York: Alexander S. Zabern.
+Onassis Public Benefit Foundation. ———. 2005. “Über das Blattzickzack-Ornament.” In Otium:
+
+624 JOHN H. OAKLEY [AJA 113
+Festschrift für Volker Michael Strocka, edited by T. Ganschow ual in Greek Art and Literature. Essays in Honour of Froma
+and M. Steinhart, 201–4. Remshalden: Verlag Bernhard Zeitlin, edited by C. Kraus, S. Goldhill, H.P. Foley, and J.
+Albert Greiner. Elsner, 151–64. Oxford: Oxford University Press.
+Kunze-Götte, E. 1992. Der Kleophrades-Maler unter Malern Lynch, K.M. 2009. “Erotic Images on Attic Vases: Markets
+schwarzfiguriger Amphoren. Mainz: Philipp von Zabern. and Meanings.” In Athenian Potters and Painters. Vol. 2,
+———. 2002. “Ornamentik und Werkstatt.” In Vasenforsc- edited by J.H. Oakley and O. Palagia, 158–64. Oxford:
+hung und Corpus Vasorum Antiquorum: Standortbestimmung Oxbow.
+und Perspektiven, edited by M. Bentz, 97–110. Beihefte Lyons, C.L. 2002. “The Duke of Noia’s Classical Antiqui-
+zum CVA Deutschland 1. Munich: C.H. Beck. ties.” In Essays in Honor of Dietrich von Bothmer, edited by
+———. 2006. Myrte als Attribut und Ornament auf attischen A.J. Clark and J. Gaunt, 195–201. Allard Pierson Series
+Vasen. Kilchberg: Akanthus. 14. Amsterdam: Allard Pierson Museum.
+Kunze-Götte, E., J. Heiden, and J. Burow. 2000a. Archaische Maffre, J.-J., V. Bellelli, P. Dupont, D. Fontannaz, D.
+Keramik aus Olympia: Lakonische und lakonisierende Keramik, Frère, and G. Siebert. 2008. “Bulletin Archéologique.
+Korinthische Keramik, Attisch schwarzfigurige Keramik. Ol- Céramique.” RÉG 121:149–370.
+Forsch 28. Berlin: Walter de Gruyter. Maggiani, A. 1997. Vasi attici figurati con dediche a divinità
+Kunze-Götte, E., K. Tancke, and K. Vierneisel. 2000b. Die etrusche. Rome: Giorgio Bretschneider.
+Nekropole der Mitte des 6. bis Ende des 5. Jahrhunderts: Die Maischberger, M. 2002. Die griechische Klassik: Idee oder
+Beigaben. Kerameikos 7(2). Berlin: Walter de Gruyter. Wirklichkeit. Eine Ausstellung im Martin-Gropius-Bau, Berlin,
+Kurtz, D.C. 1985. “Beazley and the Connoisseurship of 1. März–2. Juni 2002 und in der Kunst- und Ausstellungshal-
+Greek Vases.” In Greek Vases in the J. Paul Getty Museum. le der Bundesrepublik Deutschland, Bonn, 5. Juli–6. Oktober
+Vol. 2, 236–50. BAR-IS 1796. Occasional Papers on An- 2002 [12. Juli–13. Oktober]. Berlin: Antikensammlung.
+tiquities 3. Malibu: The J. Paul Getty Museum. Mannack, T. 2001. The Late Mannerists in Athenian Vase-
+———. 2004. “A Corpus of Ancient Vases: Hommage à Painting. Oxford: Oxford University Press.
+Edmond Pottier.” RA:259–86. ———. 2006. Haspels Addena: Additional References to C.H.E.
+Kurtz, D.C., and J.D. Beazley. 1983. The Berlin Painter. Ox- Haspels Attic Black-Figured Lekythoi. Oxford: Oxford Uni-
+ford: Oxford University Press. versity Press.
+Kurtz, D.C., C. Meyer, D. Saunders, A. Tsingarida, and N. Marconi, C., ed. 2004a. Greek Vases: Images, Contexts and
+Harris, eds. 2008. Essays in Classical Archaeology for Eleni Controversies. Leiden: Brill.
+Hatzivassiliou 1977–2007. Oxford: Beazley Archive and ———. 2004b. “Images for a Warrior: On a Group of
+Archaeopress. Athenian Vases and Their Public.” In Greek Vases: Im-
+Langlotz, E. 1920. Zur Zeitbestimmung der strengrotfigurigen ages, Contexts and Controversies, edited by C. Marconi,
+Vasenmalerei und der gleichzeitigen Plastik: Beiträge. Leipzig: 27–40. Leiden: Brill.
+E.A. Seemann. Masci, M.E. 2003. Documenti per la storia del collezionismo di
+Lapatin, K. 2008. Papers on Special Techniques in Athenian vasi antichi nel XVIII secolo Lettere ad Anton Francesco Gori
+Vases. Malibu: The J. Paul Getty Museum. (Firenze, 1691–1757). Naples: Liguori.
+Lear, A., and E. Cantarella. 2008. Images of Pederasty: Boys ———. 2008. Picturae Etruscorum in vasculis: La raccolta vati-
+Were Their Gods. London and New York: Routledge. cana e il collezionismo di vasi antichi nel primo Settecento. Mu-
+Lewis, S. 2002. The Athenian Woman: An Iconographic Hand- sei Vaticani–Museo Gregoriano Etrusco, Documenti e
+book. London: Routledge. Monografie 1. Rome: L’Erma di Bretschneider.
+———. 2003. “Representation and Reception: Athenian Mayor, A. 2000. “The ‘Monster of Troy’ Vase: The Earliest
+Pottery and Its Italian Context.” In Inhabiting Symbols: Artistic Record of a Vertebrate Fossil Discovery?” OJA 19:
+Symbol and Image in the Ancient Mediterranean, edited by 57–63.
+J.B. Wilkens and E. Herring, 175–92. Accordia Special- McPhee, I. 2006. “Herakles and Bousiris by the Telos Paint-
+ist Studies on the Mediterranean 5. London: Accordia er.” AntK 49:43–56.
+Research Institute. Mercati, C. 2003. Epinetron: Storia di una forma ceramica fra
+Lezzi-Hafter, A. 1976. Der Schuwalow-Maler: Eine Kannen- archeologia e cultura. Città di Castello: Petruzzi.
+werkstatt der Parthenonzeit. Kerameus 2. Mainz: Philipp Mirti, P., M. Gulmini, M. Pace, and D. Elia. 2004. “The
+von Zabern. Provenance of Red Figure Vases from Locri Epizephiri
+———. 1988. Der Eretria-Maler: Werke und Weggefährten. (South Italy): New Evidence by Chemical Anaylsis.” Ar-
+Kerameus 6. Mainz: Philipp von Zabern. chaeometry 46(2):183–200.
+Lindner, R. 2003. “Bemalte antike Keramik im Werk Law- Mitchell, A. 2009. Greek Vase Painting and the Origins of Visual
+rence Alma Tademas und seiner Zeitgenossen.” In Humor. Cambridge: Cambridge University Press.
+Griechische Keramik im kulturellen Kontext: Akten des Inter- Mommsen, H. 1997a. “ΑΜΑΣΙΣΜΕΠΟΙΕΣΕΝ: Beobachtun-
+nationalen Vasen-Symposions in Kiel vom 24. bis 28.9.2001 gen zum Töpfer Amasis.” In Athenian Potters and Painters:
+veranstaltet durch das Archäologische Institut der Christian- The Conference Proceedings, edited by J.H. Oakley, W.D.E.
+Albrechts-Universität zu Kiel, edited by B. Schmaltz and M. Coulson, and O. Palagia, 17–34. Oxford: Oxbow.
+Söldner, 287–89. Münster: Scriptorium. ———. 1997b. Exekias. Vol. 1, Die Grabtafeln. Kerameus 11.
+Lissarrague, F. 1999. “Publicity and Performance: Kalos Mainz: Philipp von Zabern.
+Inscriptions in Attic Vase-Painting.” In Performance Cul- Montanaro, A. 2007. Ruvo di Puglia e il suo territorio: Le ne-
+ture and Athenian Democracy, edited by S. Goldhill and cropoli. I corredi funerari tra la documentazione del XIX secolo
+R. Osborne, 359–73. Cambridge: Cambridge Univer- e gli scavi moderni. Rome: L’Erma di Bretschneider.
+sity Press. Moore, M.B. 1997. Attic Red-Figured and White-Ground Pot-
+———. 2001. Greek Vases: The Athenians and Their Images. Trans- tery. Agora 30. Princeton: American School of Classical
+lated by K. Allen. New York: Riverside Book Company. Studies.
+———. 2007. “Looking at Shield Devices: Tragedy and Vase Moraw, S. 1998. Die Mänade in der attischen Vasenmalerei des
+Painting.” In Visualizing the Tragic: Drama, Myth, and Rit- 6. und 5. Jahrhunderts v. Chr.: Rezeptionsästhetische Anal-
+
+2009] GREEK VASE PAINTING 625
+yse eines antiken Weiblichkeitsentwurfs. Mainz: Philipp von in Early Greek Art. New Haven: Yale University Press.
+Zabern. Paléothodoros, D. 2004. Épictétos. Louvain: Peeters.
+Muth, S. 2008. Gewalt im Bild: Das Phänomen der medialen ———. 2007. “Commercial Networks in the Mediterra-
+Gewalt im Athen des 6. und 5. Jahrhunderts v. Chr. Image nean and the Diffusion of Early Attic Red-Figure Pottery
+and Context 1. Berlin: Walter de Gruyter. (525–490 BCE).” Mediterranean Historical Review 22(2):
+Nadalini, G. 1998. “La collection Campana au musée Na- 165–82.
+poléon III et sa première dispersion dans les musées Panvini, R. 2005. Le ceramiche attiche figurate del Museo ar-
+français (1862–1863).” Journal des Savants:183–225. cheologico di Caltanissetta. Bari: Edipuglia.
+Neeft, C.W. 2000. “What is in a Name? The Painter of Vati- Panvini, R., and F. Giudice. 2003. Ta Attika: Veder greco a
+can 73 in the Getty.” In Greek Vases in the J. Paul Getty Mu- Gela. Da Rodi a Gela tra VII e V secolo a.C., Rodi, Palazzo del
+seum. Vol. 6, 1–34. Occasional Papers on Antiquities 9. Gran Maestro, 29 luglio–27 settembre 2004. Rome: L’Erma
+Malibu: The J. Paul Getty Museum. di Bretschneider.
+Neer, R.T. 2002. Style and Politics in Athenian Vase-Painting: Papadopoulos, J.K. 2003. Ceramicus Redivivus: The Early Iron
+The Craft of Democracy, ca. 530–460 B.C.E. Cambridge: Age Potters’ Field in the Area of the Athenian Agora. Hespe-
+Cambridge University Press. ria Suppl. 31. Princeton: American School of Classical
+Neils, J., and J.H. Oakley. 2003. Coming of Age in Ancient Studies at Athens.
+Greece: Images of Childhood from the Classical Past. New Ha- Papadopoulos, J.K., J.F. Vedder, and T. Schreiber. 1998.
+ven: Yale University Press. “Drawing Circles: Experimental Archaeology and the
+Noble, J.V.N. 1965. The Techniques of Painted Attic Pottery. Pivoted Multiple Brush.” AJA 102(3):507–29.
+New York: Watson-Guptill. Papanastasiou, A. 2004. Relations Between Red-Figured and
+———. 1988. The Techniques of Painted Attic Pottery. Rev. ed. Black-Glazed Vases in Athens of the 4th c. B.C. BAR-IS 1297.
+London: Thames & Hudson. Oxford: Archaeopress.
+Nørskov, V. 2002. Greek Vases in New Contexts: The Collecting Pape, J. 2000. “Die attische Kermik der Heuneburg und der
+and Trading of Greek Vases. An Aspect of the Modern Recep- keramische Südimporte in der Zone nördlich der Alpen
+tion of Antiquity. Aarhus: Aarhus University Press. während der Hallstattzeit.” In Importe und mediterrane Ein-
+Oakley, J.H. 1997. The Achilles Painter. Mainz: Philipp von flüsse auf der Heuneburg, edited by W. Kimmig, 71–175.
+Zabern. Heuneburgstudien 11. Mainz: Philipp von Zabern.
+———. 1998. “Why Study a Greek Vase-Painter?—A Re- Parlama, L. 2000. The City Beneath the City: Antiquities from
+sponse to Whitley’s ‘Beazley as Theorist.’” Antiquity the Metropolitan Railway Excavations (Exhibition held at the
+72:209–13. Museum of Cycladic Art, Athens, 29 February 2000–31 De-
+———. 1999. “‘Through a Glass Darkly’ I: Some Miscon- cember 2001). Athens: Kapon.
+ceptions About the Study of Greek Vase-Painting.” In Passeri, G.B. 1767–1775. Picturae Etruscorum in vasculis: Nunc
+Proceedings of the XVth International Congress of Classical primum in unum collectae, explicationibus et dissertationibus
+Archaeology, Amsterdam, July 12–17, 1998, edited by R.F. inlustratae. 3 vols. Rome: Johannis Zempel.
+Docter and E.M. Moorman, 286–90. Allard Pierson Se- Pfisterer-Haas, S. 2002. “Antike Reparaturen.” In Vasenforsc-
+ries 12. Amsterdam: Allard Pierson Museum. hung und Corpus Vasorum Antiquorum: Standortbestimmung
+———. 2004a. “New Vases by the Achilles Painter and Some und Perspektiven, edited by M. Bentz, 51–7. Beihefte zum
+Further Thoughts on the Role of Attribution.” In Greek CVA Deutschland 1. Munich: C.H. Beck.
+Art in View: Essays in Honour of Brian Sparkes, edited by S. Philippaki, B. 1967. The Attic Stamnos. Oxford: Oxford
+Keay and S. Moser, 63–77. Oxford: Oxbow. University Press.
+———. 2004b. Picturing Death in Classical Athens: The Evi- Picard-Cajun, P. 2003. “Le vase grec dans l’imaginaire
+dence of the White Lekythoi. Cambridge: Cambridge Uni- d’Ingres.” In Le vase grec et ses destins, edited by P. Rouil-
+versity Press. lard and A. Verbanck-Piérard, 299–314. Munich: Bier-
+———. 2009. “Attic Red-Figure Beakers: Special Vases for ing & Brinkmann.
+the Thracian Market.” AntK 52:66–74. ———. 2006. Ingres et l’Antique: L’illusion grecque. Arles:
+Oakley, J.H., and O. Palagia, eds. 2009. Athenian Potters and Actes Sud.
+Painters. Vol. 2. Oxford: Oxbow. Pipili, M. 2001. “Samos, the Artemis Sanctuary: The Laco-
+Oakley, J.H., W.D.E. Coulson, and O. Palagia, eds. 1997. nian Pottery.” JdI 116:17–102.
+Athenian Potters and Painters: The Conference Proceedings. Posamentir, R. 2006. “The Greeks in Berezan and Naukra-
+Oxford: Oxbow. tis: A Similar Story?” In Naukratis: Greek Diversity in Egypt,
+Oenbrink, O. 1997. Das Bild im Bilde: Zur Darstellung von edited by A. Villing and U. Schlotzhauer, 159–67. Lon-
+Götterstatuen und Kultbildern auf griechischen Vasen. Frank- don: British Museum Press.
+furt am Main: Peter Lang. Radici Colace, P., ed. 2005. Lexicon Vasorum Graecorum. Vol. 5.
+Osborne, R. 1996. “Pots, Trade and the Archaic Greek Pisa: Scuola Normale Superior.
+Economy.” Antiquity 70:31–44. Reichert-Südbeck, P. 2000. “Ein Troianisches Pferd auf
+———. 2001. “Why Did Athenian Pots Appeal to the Etrus- einer mittelkorinthischen Kotyle.” In Greek Vases in the J.
+cans?” WorldArch 33:277–95. Paul Getty Museum. Vol. 6, 35–44. Occasional Papers on
+———. 2004a. “Images of a Warrior: On A Group of Athe- Antiquities 9. Malibu: The J. Paul Getty Museum.
+nian Vases and Their Public.” In Greek Vases: Images, Reusser, C. 2002. Vasen für Etrurien: Verbreitung und Funk-
+Contexts and Controversies, edited by C. Marconi, 41–54. tionen attischer Keramik im Etrurien des 6. und 5. Jahrhun-
+Leiden: Brill. derts v. Chr. Zurich: Akanthus.
+———. 2004b. “Workshops and the Iconography and Dis- Richter, G.M.A. 1923. The Craft of Athenian Pottery: An In-
+tribution of Athenian Red Figure Pottery: A Case Study.” vestigation of the Technique of Black-Figured and Red-Figured
+In Greek Art in View: Studies in Honour of Brian Sparkes, ed- Athenian Vases. New Haven: Yale University Press.
+ited by S. Keay and S. Moser, 78–94. Oxford: Oxbow. Roberts, S.R. 1978. The Attic Pyxis. Chicago: Ares Publishers.
+Padgett, J.M. 2003. The Centaur’s Smile: The Human Animal Rothwell, K. 2007. Nature, Culture and the Origins of Greek
+
+626 JOHN H. OAKLEY [AJA 113
+Comedy: A Study of Animal Choruses. Cambridge: Cam- edited by O. Palagia and A. Choremi-Spetsieri, 59–72.
+bridge University Press. Oxford: Oxbow.
+Rotroff, S. 2009. “Early Red-Figure in Context.” In Athenian Schwarz, S.J. 1996. Greek Vases in the National Museum of
+Potters and Painters. Vol. 2, edited by J.H. Oakley and O. Natural History, Smithsonian Institution, Washington, D.C.
+Palagia, 250-60. Oxford: Oxbow. Rome: L’Erma di Bretschneider.
+Rouet, P. 2001. Approaches to the Study of Attic Vases: Potti- Shanks, M. 1996. Classical Archaeology of Greece: Experiences
+er and Beazley. Translated by L. Nash. Oxford: Oxford of the Discipline. London: Routledge.
+University Press. Shapiro, H.A. 1997. “Correlating Shape and Subject: The
+Rouillard, P., and A. Verbanck-Piérard, eds. 2003. Le vase Case of the Archaic Pelike.” In Athenian Potters and
+grec et ses destins. Munich: Biering & Brinkmann. Painters: The Conference Proceedings, edited by J.H. Oak-
+Sabattini, B., ed. 2000. La céramique attique du IVe siècle en ley, W.D.E. Coulson, and O. Palagia, 63–70. Oxford:
+Méditerranée occidentale. Naples: Centre Jean Bérard. Oxbow.
+Salmon, J. 2000. “Pots and Profit.” In Periplous: Papers on ———. 2000. “Modest Athletes and Liberated Women:
+Classical Art and Archaeology Presented to Sir John Boardman, Etruscans on Attic Black-Figured Vases.” In Not the Clas-
+edited by G.R. Tsetskhladze, A.J.N.W. Prag, and A.M. sical Ideal: Athens and the Construction of the Other in Greek
+Snodgrass, 245–52. London: Thames & Hudson. Art, edited by B. Cohen, 313–37. Leiden: Brill.
+Sarti, S. 2001. Giovanni Pietro Campana (1808–1880): The ———. 2004. “Leagros the Satyr.” In Greek Vases: Images,
+Man and His Collection. Studies in the History of Collec- Contexts and Controversies, edited by C. Marconi, 1–11.
+tions 2. Oxford: Archaeopress and Beazley Archive. Leiden: Brill.
+Schäfer, A. 1997. Unterhaltung beim griechischen Symposion: Shear, T.L., Jr. 1993. “The Persian Destruction of Athens:
+Darbietungen, Spiele und Wettkämpfe von homerischer bis in Evidence from Agora Deposits.” Hesperia 62:383–482.
+spätklassische Zeit. Mainz: Philipp von Zabern. Shefton, B.B. 1999. “The Lancut Group: Silhouette Tech-
+Schauenburg, K. 1999–2008. Studien zur unteritalischen nique and Coral Red. Some Attic Vth Century Export
+Vasenmalerei. Vols. 1–12. Kiel: Ludwig Verlag. Material in Pan-Mediterranean Sight.” In Céramique et
+Scheibler, I. 1987. “Bild und Gefäss.” JdI 102:57–118. peinture grecques: Modes d’emploi. Actes du colloque interna-
+Schiering, W. 2002. “Zur Entstehung und Geschichte tional, École du Louvre, 26–27–28 avril 1995, edited by
+der Sammlungen antiker Vasen an deutschen Uni- M.-C.Villanueva Puig, F. Lissarrague, P. Rouillard, and
+versitäten.” In Vasenforschung und Corpus Vasorum Anti- A. Rouveret, 463–79. Paris: Mars.
+quorum: Standortbestimmung und Perspektiven, edited by Siewert, P., and S. Brenne, eds. 2002. Ostrakismos-Testimo-
+M. Bentz, 123–31. Beihefte zum CVA Deutschland 1. nien. Vol. 1, Die Zeugnisse antiker Autoren, der Inschriften und
+Munich: C.H. Beck. Ostraka über das athenische Scherbengericht aus vorhellenist-
+Schlotzhauer, U. 2007. “Zum Verhältnis zwischen sog: Tier- ischer Zeit (487–322 v. Chr.). Stuttgart: Franz Steiner.
+fries- und Fikellurastil (SiA I and II).” In Frühes Ionien: Eine Sisto, M.A. 2006. “Forma e decorazione figurate dello stam-
+Bestandsaufnahme. Panionion-Symposion Güzelçamlı, 26. Sep- nos dalla Grecia alla Magna Grecia.” In Il greco, il barbaro
+tember–1. Oktober 1999, edited by J. Cobet, V. von Graeve, e la ceramic attica: Immaginario del diverso, processi di scam-
+W.-D. Niemeier, and K. Zimmerman, 263–93. Milesische bio e autorappresentazione degli indigeni. Vol. 3, edited by
+Forschungen 5. Mainz: Philipp von Zabern. F. Giudice and R. Panvini, 151–63. Rome: L’Erma di
+Schmaltz, B., and M. Söldner, eds. 2003. Griechische Keramik Bretschneider.
+im kulturellen Kontext: Akten des Internationalen Vasen- Smith, T.J. 2003. “Black-Figure Vases in the Collection of
+Symposions in Kiel vom 24. bis 28.9.2001 veranstaltet durch the British School at Athens.” BSA 98:347–68.
+das Archäologische Institut der Christian-Albrechts-Universität Söldner, M. 2007. ΒΙΟΣ ΕΥΔΑΙΜΟΝ: Zur Ikonographie des
+zu Kiel. Münster: Scriptorium. Menschen in der rotfigurigen Vasenmalerei Unteritaliens. Die
+Schmidt, M. 2003. “Schreibende Vasenmaler in Unterit- Bilder aus Lukanien. Ingelheim am Rheim: Bibliopolis.
+alien.” In Griechische Keramik im kulturellen Kontext: Ak- Sotheby’s. 1998. The J.L. Theodor Collection. 17 December
+ten des Internationalen Vasen-Symposions in Kiel vom 24. bis 1998, New York.
+28.9.2001 veranstaltet durch das Archäologische Institut der Sourvinou-Inwood, C. 1995. “Reading” Greek Death: To the
+Christian-Albrechts-Universität zu Kiel, edited by B. Schmaltz End of the Classical Period. Oxford: Oxford University
+and M. Söldner, 171–74. Münster: Scriptorium. Press.
+Schmidt, S. 2005. Rhetorische Bilder auf attischen Vasen: Visuelle Sparkes, B.A. 1996. The Red and the Black: Studies in Greek
+Kommunikation im 5. Jahrhundert v. Chr. Berlin: Reimer. Pottery. London: Routledge.
+Schmidt, S., and J.H. Oakley, eds. Forthcoming. Herme- Sparkes, B.A., and L. Talcott. 1970. Black and Plain Pottery
+neutik der Bilder: Beiträge zu Ikonographie und Interpretation of the 6th, 5th and 4th Centuries B.C. Agora 12. Princeton:
+griechischer Vasenmalerei. Beihefte zum CVA Deutschland American School of Classical Studies at Athens.
+4. Munich: C.H. Beck. Stansbury-O’Donnell, M.D. 1999. Pictorial Narrative in Ancient
+Schnapp, A. 1997. Le chasseur et la cité: Chasse et érotique en Greek Art. Cambridge: Cambridge University Press.
+Grèce ancienne. Paris: Albin Michel. ———. 2006. Vase Painting, Gender, and Social Identity in Ar-
+Schneider-Herrmann, G. 1980. Red-Figured Lucanian and chaic Athens. Cambridge: Cambridge University Press.
+Apulian Nestorides and Their Ancestors. Allard Pierson Se- Steiner, A. 2007. Reading Greek Vases. Cambridge: Cam-
+ries 1. Amsterdam: Allard Pierson Museum. bridge University Press.
+Schreiber, T. 1999. Athenian Vase Construction: A Potter’s Steinhart, M. 2004. Die Kunst der Nachahmung: Darstel-
+Analysis. Malibu: The J. Paul Getty Museum. lungen mimetischer Vorführungen in der griechischen Bild-
+Schultz, P. 2007. “The Iconography of the Athenian Apo- kunst archaischer und klassischer Zeit. Mainz: Philipp von
+bates Race: Origins, Meanings, Transformation.” In The Zabern.
+Panathenaic Games: Proceedings of an International Con- Stibbe, C.M. 2004. Lakonische Vasenmaler des sechsten Jahr-
+ference held at the University of Athens, May 11–12, 2004, hunderts v. Chr.: Supplement. Amsterdam: North-Holland
+
+2009] GREEK VASE PAINTING 627
+Publishing Company. Vidale, M. 2002. L’idea di un lavoro lieve: Il lavoro artigianale
+Stissi, V. 1999. “Modern Finds and Ancient Distribution.” nelle immagini della ceramica greca tra VI e IV secolo a.C.,
+In Céramique et peinture grecques: Modes d’emploi. Actes du Università degli Studi di Padova. Saltuarie dal laboratorio
+colloque international, École du Louvre, 26–27–28 avril 1995, del Piovego 5. Padua: Imprimitur.
+edited by M.-C. Villanueva Puig, F. Lissarrague, P. Rouil- Villanueva Puig, M.-C. 2007. “Des signatures de potiers et
+lard, and A. Rouveret, 351–55. Paris: Mars. de peintres de vases à l’époque grecque archaïque et de
+Sutton, R.F. 2009. “The Invention of the Female Nude: leurs interprétations.” Métis 5:27–50.
+Zeuxis, Vase-Painting, and the Kneeling Bather.” In Villanueva Puig, M.-C., F. Lissarrague, P. Rouillard, and A.
+Athenian Potters and Painters. Vol. 2, edited by J.H. Oak- Rouveret, eds. 1999. Céramique et peinture grecques: Modes
+ley and O. Palagia, 270-79. Oxford: Oxbow. d’emploi. Actes du colloque international, École du Louvre,
+Szilágyi, J.G. 1992. Ceramica etrusco-corinzia figurata. Pt. 1, 26–27–28 avril 1995. Paris: Mars.
+630–580 a.C. Florence: Leo S. Olschki. Villing, A., and U. Schlotzhauer, eds. 2006. Naukratis: Greek
+———. 1998. Ceramica etrusco-corinzia figurata. Pt. 2, Diversity in Egypt. London: British Museum Press.
+590/580–550 a.C. Florence: Leo S. Olschki. von Bothmer, D. 1998. “Forgeries of Greek Vases: An Over-
+Taplin, O. 2007. Pots and Plays: Interactions Between Tragedy view of a Perplexing Subject.” Minerva 9(2):8–17.
+and Greek Vase-Painting of the Fourth Century B.C. Los An- von den Hoff, R., and S. Schmidt, eds. 2001. Konstruktionen
+geles: The J. Paul Getty Museum. von Wirklichkeit: Bilder im Griechenland des 5. und 4. Jahr-
+Threatte, L. 1980–1996. The Grammar of Attic Inscriptions. hunderts v. Chr. Stuttgart: Franz Steiner.
+Vols. 1, 2. Berlin: Walter de Gruyter. Wachter, R. 2001. Non-Attic Greek Vase Inscriptions. Oxford:
+Tiverios, M. 1996. Ελλενική Τέχνη. Αρχαία αγγεία. Athens: Oxford University Press.
+Ekdotiki Athenon. Walsh, D. 2008. Distorted Ideals in Greek Vase-Painting: The
+Todisco, L., ed. 2003. La ceramic figurata a soggetto tragico in World of Mythological Burlesque. Cambridge: Cambridge
+Magna Grecia e in Sicilia. Rome: Giorgio Bretschneider. University Press.
+Tölle-Kastenbein, R. 1983. “Bemerkungen zur absoluten Walton, M.S., E. Doehne, K. Trentelmann, and G. Chiari.
+Chronologie spätarchaischer und frühklassischer Den- 2008. “A Preliminary Investigation of Coral-Red Glosses
+kmäler Athens.” AA:573–84. Found on Attic Pottery.” In Papers on Special Techniques
+Torelli, M. 2007. Le strategie di Kleitias: Composizione e pro- in Athenian Vases, edited by K. Lapatin, 95–104. Malibu:
+gramma figurativo del vaso François. Milan: Electa. The J. Paul Getty Museum.
+Tosto, V. 1999. The Black-Figure Pottery Signed NIKOSTHENES Wannagat, D. 2009. Archaisches Lachen: Die Entstehung einer
+EPOIESEN. Allard Pierson Series 11. Amsterdam: Allard komischen Bilderwelt in der korinthischen Vasenmalerei. Ber-
+Pierson Museum. lin: Walter de Gruyter.
+Tsingardia, A. 2001. “Soif d’émotions: La representation Watson, W., and C. Todeschini. 2006. The Medici Conspira-
+des sentiments dans la céramique attique des VIe et Ve cy: The Illicit Journey of Looted Antiquities from Italy’s Tomb
+s. av. n. ère.” RBPhil 79(1):5–30. Raiders to the World’s Greatest Museums. New York: Pub-
+Tuna-Nörling, Y. 1995. Die Ausgrabungen von Alt-Smyrna lic Affairs.
+und Pitane: Die attisch-schwarzfigurige Keramik und der at- Whitley, J. 1997. “Beazley as Theorist.” Antiquity 71:40–7.
+tische Keramikexport nach Kleinasien. IstForsch 41. Tübin- Williams, D. 1996. “Refiguring Attic Red-Figure: A Review
+gen: Ernst Wasmuth. Article.” RA:227–52.
+———. 2002. “Archaische attische Keramik in Ionien.” In Winkler-Horacek, L. 2009. Monster in der frühgriechischen
+Greek Settlements in the Eastern Mediterranean and the Black Kunst. Berlin: Walter de Gruyter.
+Sea, edited by G.R. Tsetskhladze and A.M. Snodgrass, Woodford, S. 2003. Images of Myths in Classical Antiquity.
+97–129. BAR- IS 1062. Oxford: Archaeopress. Cambridge: Cambridge University Press.
+Turner, M. 2000. “Attribution and Iconography.” Medit- Wünsche, R. 2003. Herakles. Herkules. Munich: Staatliche
+Arch 13:55–66. Antikensammlung.
+Verbanck-Piérard, A., N. Massur, and D. Frère, eds. 2008. Zaphiropoulou, P. 2003. La céramique “mélienne.” Délos 41.
+Parfums de l’antiquité: La rose et l’incens en Méditerranée. Athens: École Française d’Athènes.
+Mariemont: Musée Royale de Mariemont.
